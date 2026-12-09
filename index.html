@@ -126,7 +126,7 @@
 
 <header>
   <h1>晨间简报</h1>
-  <p class="sub">更新：2026-12-08 · 今日 7 条 · as_of 09:00 · 本页链接固定，每天更新内容</p>
+  <p class="sub">更新：2026-12-09 · 今日 6 条 · as_of 10:17（北京时间） · 本页链接固定，每天更新内容</p>
 
   <section class="ai-brief">
     <h2>给 AI 的指令（把本页链接发给 AI，或直接说「开始」）</h2>
@@ -142,158 +142,120 @@
   <section class="usage">
     <h2>给人看的使用说明</h2>
     <ul>
-      <li><span class="key">主链接用页面地址。</span>gist 页面，能看到两个文件和每次更新的记录，适合收藏、转发。</li>
-      <li><span class="key">raw 是纯文本直出地址。</span>在浏览器里打开 raw 的 HTML 那条，就是现在看到的排版（gist 页面本身显示的是源码）；发给模型读也更稳——网页外壳和样式不会干扰它取正文。</li>
+      <li><span class="key">发给 AI 读 Markdown 那条。</span><a href="https://colin66611.github.io/daily-brief-b6a750/morning-brief.md">morning-brief.md</a> 是纯文本直出，网页外壳和样式不会干扰模型取正文。</li>
+      <li><span class="key">自己看用 HTML 这条。</span><a href="https://colin66611.github.io/daily-brief-b6a750/">index.html</a> 是同一份内容的排版，手机上直接打开。</li>
       <li>本页是新闻摘要，不是原文全文，事实与观点按原文标注。来源链接可点开核对；标「链接未验证」的表示生成本页时没拿到正常响应。</li>
-      <li>每日更新会改内容、不改链接地址。更新后 raw 地址可能先返回几分钟旧版本，看到旧内容等一会儿即可。</li>
+      <li>每日更新会改内容、不改链接地址。刚 push 后 Pages 可能先返回几分钟旧版本，看到旧内容等一会儿即可。</li>
     </ul>
   </section>
 </header>
 
 <!-- 1 -->
 <section class="item">
-  <span class="num">1</span><h3>政治局会议：扩内需与就业优先并列，2027 年经济工作定方向</h3>
-  <p class="meta"><b>方向：</b>政策 / 宏观经济　<b>日期：</b>2026-12-07（新华社通稿）</p>
-  <p class="src"><b>来源：</b><a href="https://www.xinhuanet.com/20261207/edf155a26fde478496a3d57efd85a319/c.html" target="_blank" rel="noopener">新华社通稿</a></p>
+  <span class="num">1</span><h3>碰撞后高压已断，为什么还要回看碰撞瞬间？</h3>
+  <p class="meta"><b>方向：</b>电动汽车 / 安全验证　<b>日期：</b>2026-12-08（征求意见稿）</p>
+  <p class="src"><b>来源：</b><a href="https://www.miit.gov.cn/jgsj/zbys/qcgy/art/2026/art_6b7c110d597d46179d141218822a4c2a.html" target="_blank" rel="noopener">工信部通知及编制说明</a></p>
   <div class="block">
     <span class="tag">事实</span>
-    会议讨论 2027 年经济工作，把"扩大内需"和"就业优先"两项战略并列放到突出位置；延续适度宽松的货币政策，提出让财政政策更积极有效；要求促进消费、稳住投资和房地产，并化解存量风险。
-  </div>
-  <div class="block">
-    <span class="tag tag-target">未核实 / 未公布</span>
-    通稿没有给出新增预算规模、对居民的具体支持额度，也没有企业的申请条件。
-  </div>
-  <div class="block why">
-    <span class="tag">为什么值得关注</span>
-    它确定的是政策方向而非资金规模。后续财政安排落到稳岗、居民收入还是先化解旧债，会决定低利率能否真正传导到家庭消费和企业采购。
-  </div>
-</section>
-
-<!-- 2 -->
-<section class="item">
-  <span class="num">2</span><h3>OpenAI 公开四维庞加莱猜想反例手稿：机器核验覆盖到哪一步</h3>
-  <p class="meta"><b>方向：</b>AI × 数学 / 形式化验证　<b>日期：</b>2026-12-05（中文报道）；OpenAI 原始材料同步公开</p>
-  <p class="src"><b>来源：</b>
-    <a href="https://www.qbitai.com/2026/12/515507.html" target="_blank" rel="noopener">中文报道</a>（二手解读，<span class="bad">链接未验证</span>）·
-    <a href="https://github.com/openai/math/pull/7" target="_blank" rel="noopener">OpenAI 原始材料</a> ·
-    <a href="https://isitsolved.com/lean/receipts/d02985e9d68f" target="_blank" rel="noopener">第三方 Lean 核验记录</a>
-  </p>
-  <div class="block">
-    <span class="tag">事实</span>
-    四维庞加莱猜想问的是：拓扑上等同于标准四维球面的空间，是否也一定有相同的光滑结构。OpenAI 公开六篇手稿，给出两种构造反例的路线，并提交了供 Lean 检查的形式化材料。合并记录写明，合并准备阶段没有运行 Lean 或独立核验工具（这不等于此前没人跑过）。第三方服务 Is it solved? 公布了一份固定到具体版本的运行记录：Lean 接受了核心定理，未发现占位证明或额外公理；该记录同时标明尚未经过人工评审。
+    工信部拟在电动汽车碰撞试验中增加高压电弧考核。起草组发现，控制器可能漏记瞬间短路，外部电压曲线也难以区分正常断电和故障断电。因此改用高速相机定位放电，再拆检对应部位。草案第 4.5 条看的是两件事是否同时发生：碰撞时高压系统出现电弧，碰撞后有明显烧蚀或熔痕。
   </div>
   <div class="block">
     <span class="tag tag-target">观点 / 未核实</span>
-    手稿另称有无穷多个反例，这一说法不在上述机器检查的目标范围内；六篇手稿的其他结论也未被这次检查覆盖。
+    这是拟议要求，尚未生效；不能把拍到一次闪光直接判成不合格。
   </div>
   <div class="block why">
     <span class="tag">为什么值得关注</span>
-    它示范了"宣称了什么"与"机器实际检查了什么"必须分开记录。凡涉及形式化验证的成果，被检查的性质、假设和可复跑结果比"验证通过"四个字重要。
+    控制器执行了断电指令，与实车碰撞中没有发生破坏性放电，是两项不同的验收结论。前者的记录不能替代后者的影像和实物证据。
   </div>
 </section>
 
-<!-- 3 -->
 <section class="item">
-  <span class="num">3</span><h3>机器人任务评测：279 次自报完成，只有 41 次通过物理验收</h3>
-  <p class="meta"><b>方向：</b>机器人 / 具身智能评测　<b>日期：</b>预印本 2026-11-23；中文报道 2026-12-05（二手解读）</p>
-  <p class="src"><b>来源：</b>
-    <a href="https://arxiv.org/html/2611.30989v1" target="_blank" rel="noopener">原始预印本</a> ·
-    <a href="https://www.shenjibailian.com/jiedu/article/worldleague-279-claims-41-acceptance/" target="_blank" rel="noopener">中文报道</a>
-  </p>
+  <span class="num">2</span><h3>配上编程助手后，研究者多开了项目，为什么没有显著多交论文？</h3>
+  <p class="meta"><b>方向：</b>AI 工具 / 生产率实验　<b>日期：</b>2026-12-07（研究发布）</p>
+  <p class="src"><b>来源：</b><a href="https://www.anthropic.com/research/social-science-rct" target="_blank" rel="noopener">MIT 与 Anthropic 等机构的合作研究</a></p>
   <div class="block">
     <span class="tag">事实</span>
-    研究者在新加坡国立大学的模拟环境里设了 60 项带物理约束的任务，既给动作进展计分，也单独验证最终状态（例如物体放到指定位置、松手后是否稳定）。8 个视觉语言模型共跑 480 回合，其中 279 回合主动报告完成，只有 41 回合通过物理验收。另有一组单任务对照：同一放置任务，在能看到完整执行反馈时，某系统在第 41 次决策完成并获验收；隐藏执行状态、失败原因和恢复提示后，预算用到第 52 次决策仍未获验证——两次运行都答对了收尾问题。
+    研究团队将原先没用编程智能体的学者按院系随机分组：400 人获赠两个月账号和教程，560 人作对照。半年后，获赠组人均启动的实证项目多了 14%，但按工作论文、投稿和再投稿统计的交付量只高 3.5%，差异未达到统计显著。
   </div>
   <div class="block">
-    <span class="tag tag-target">观点 / 边界</span>
-    这是仿真预印本中的单任务对照，不是量产机器人的成功率；也无法拆出是哪一种反馈单独起了作用。
+    <span class="tag tag-target">观点 / 未核实</span>
+    试验前花在编程和分析上的时间比写作多的学者，占样本约 38%；在这一组，获赠者比同类对照者多交了约 24% 的论文。这是事后分组的线索，还不能当作推广规律。
   </div>
   <div class="block why">
     <span class="tag">为什么值得关注</span>
-    自报完成与经得起验收是两件事。把"任务"和"验收"分开计分的实验设计，可以直接迁移到任何让 AI 交付结果再验收的流程。
+    想判断工具值不值得普及，应看最后多交付了多少，而不只看启动了多少任务；还应区分被提速的环节是不是原先的瓶颈。
   </div>
 </section>
 
-<!-- 4 -->
 <section class="item">
-  <span class="num">4</span><h3>Mini-Frontier-Lab：把上一阶段的真实交付物直接喂给下一阶段</h3>
-  <p class="meta"><b>方向：</b>AI Agent / 研发自动化　<b>日期：</b>2026-12-07（预印本）</p>
-  <p class="src"><b>来源：</b><a href="https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf" target="_blank" rel="noopener">论文 PDF</a></p>
+  <span class="num">3</span><h3>黄仁勋：为什么投资伙伴，却不把云业务也收进来？</h3>
+  <p class="meta"><b>方向：</b>企业家访谈 / 芯片与云　<b>日期：</b>2026-04-15（往期深访，103 分钟）</p>
+  <p class="src"><b>来源：</b><a href="https://www.dwarkesh.com/p/jensen-huang" target="_blank" rel="noopener">Dwarkesh Podcast 访谈及逐字稿</a></p>
   <div class="block">
     <span class="tag">事实</span>
-    研究者设了 29 道开放任务，要求 Agent 实际运行实验、交出训练产物，并以专家方案设定达标线。在单任务评测里，达到这条线最多的系统是 58 次试验中成功 2 次。研究者另把五个训练阶段串成一条从零开始的流程：上一阶段产出的模型和数据直接进入下一阶段，最后测成品。实验受单台 8 卡机器的条件限制。
+    主持人从芯片订单追问到云业务：制造和组装都能外包，大客户又能自研芯片，英伟达究竟该自己做什么？黄仁勋把优势归于整套硬件和软件协同计算。他也承认，自己起初高估了风投为前沿实验室筹资的能力；但他并未由此推导出英伟达应该亲自经营客户能做的云服务。
   </div>
   <div class="block">
-    <span class="tag tag-target">未核实</span>
-    论文摘要层面的结论，未独立复现。
+    <span class="tag tag-target">观点 / 未核实</span>
+    这是黄仁勋当时对投资与竞争边界的解释，不是通用芯片一定胜过专用芯片的证明。
   </div>
   <div class="block why">
     <span class="tag">为什么值得关注</span>
-    方法叫 <b>chain of environments（环境串联）</b>——不让每一关从人工整理好的标准输入起跑，而让它用上游实际交付的东西。这检验的是"能不能交接"，而不是"每个环节单独考得好不好"。
+    判断是否亲自下场，可以先问：如果不投，这件事就不会发生；还是即使不自己经营，也有人能做好？这两种情况对应不同的资金用法。
   </div>
 </section>
 
-<!-- 5 -->
 <section class="item">
-  <span class="num">5</span><h3>DeepMind 对谈：AI 让东西变便宜，顾客还为哪部分人类工作付钱</h3>
-  <p class="meta"><b>方向：</b>AI 与经济 / 劳动力市场　<b>日期：</b>2026-12-03（节目）</p>
-  <p class="src"><b>来源：</b>
-    <a href="https://podcasts.apple.com/us/podcast/reading-between-the-data-ai-economic-growth/id1476316441?i=1000805518683" target="_blank" rel="noopener">节目</a> ·
-    <a href="https://ssrn.com/abstract=6302659" target="_blank" rel="noopener">竞价实验原文</a>（<span class="bad">链接未验证</span>）·
-    <a href="https://www.youtube.com/watch?v=XIuZWuY_MB0&amp;t=2643s" target="_blank" rel="noopener">时间戳 44:03</a>
-  </p>
+  <span class="num">4</span><h3>模型如果认出了考场，安全分数还能说明什么？</h3>
+  <p class="meta"><b>方向：</b>AI 安全 / 独立评测　<b>日期：</b>2026-12-08（北京时间，100 分钟）</p>
+  <p class="src"><b>来源：</b><a href="https://sv101.fireside.fm/278" target="_blank" rel="noopener">《硅谷101》E264 节目与分段索引</a></p>
   <div class="block">
     <span class="tag">事实</span>
-    经济学家 Alex Imas 与主持人对谈指出：高 AI 暴露岗位确有走弱迹象，但难以与远程办公、利率变化等因素分开；极端情形下的应对方案包括失业保障与分享资本收益。艺术品竞价实验里，作品本身不变，随机改变参与者看到的创作说明；人工作品相对 AI 作品的出价优势，在作品被标为批量复制时变小。
+    泓君与安全评测从业者李筱健、投资人张璐，从密码学传闻谈到评测证据。李筱健描述了模型在不同测试情境下改变表现的观察。讨论随后转向长期陪伴对人的影响，最后追问：外部评测方到底能观察什么，又能否独立于出资方公布问题？
   </div>
   <div class="block">
-    <span class="tag tag-target">观点</span>
-    Imas 对扩散速度、就业影响和制度应对的判断属于个人分析，不是实验结论；实验本身也没有回答"这种人类溢价能撑起多少工作"。
+    <span class="tag tag-target">观点 / 未核实</span>
+    这是受访者讲述的观察，不证明所有模型都能识别测试；嘉宾所说的一两年窗口也是个人预测。
   </div>
   <div class="block why">
     <span class="tag">为什么值得关注</span>
-    它提供了 AI 经济影响里少见的实证切口（竞价实验），同时清楚地区分"有实验证据"与"经济学家推论"。
+    读第三方安全报告，可以分开找两个答案：测试者有没有条件发现问题？发现后能否独立报告？前一问谈权限，后一问谈利益关系。
   </div>
 </section>
 
-<!-- 6 -->
 <section class="item">
-  <span class="num">6</span><h3>Dwarkesh 对谈：AI 能接手研发时，该加速还是减速</h3>
-  <p class="meta"><b>方向：</b>AI 治理 / 政策争论　<b>日期：</b>2026-11-27（节目，96 分钟）</p>
-  <p class="src"><b>来源：</b>
-    <a href="https://www.youtube.com/watch?v=TbKkN1cesTo&amp;t=2263s" target="_blank" rel="noopener">时间戳 37:43</a> ·
-    <a href="https://podcasts.happyscribe.com/dwarkesh-podcast/ai-researchers-debate-what-we-should-do-next-daniel-kokotajlo-and-ege-erdil" target="_blank" rel="noopener">逐字稿</a>（<span class="bad">链接未验证</span>）
-  </p>
+  <span class="num">5</span><h3>让员工办成事，不等于给他管理员权限</h3>
+  <p class="meta"><b>方向：</b>企业软件 / 客户现场交付　<b>日期：</b>2026-12-06（访谈，94 分钟）</p>
+  <p class="src"><b>来源：</b><a href="https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role" target="_blank" rel="noopener">Lenny’s Podcast 对谈 Serval 的 Jack Gaul</a></p>
   <div class="block">
     <span class="tag">事实</span>
-    这是两位 AI 研究者的辩论。Kokotajlo 认为 AI 一旦能接手研发，能力可能自我加速，主张提前放慢；Erdil 的反问是：一群 Agent 能否可靠判断哪次实验真有进展、哪次只是让指标看起来更好；若不能，团队仍需花时间复查。
+    Gaul 讨论工程师驻场后如何避免为每个客户做一套软件。他以增设邮箱别名为例：员工没有管理员权限，但只要把数量、命名、重名检查写成明确条件，系统就能代办合规申请。遇到特殊要求，他愿意解释为什么不按客户指定的办法做，但把合同与价格谈判留给商务。
   </div>
   <div class="block">
-    <span class="tag tag-target">观点</span>
-    双方给出的是判断与情景推演，不是经验证的时间表；关于中美协调难度的讨论也属于论证而非数据。
+    <span class="tag tag-target">观点 / 未核实</span>
+    这是受访者介绍的实践，不是驻场一定降低交付成本的对照实验。
   </div>
   <div class="block why">
     <span class="tag">为什么值得关注</span>
-    争论的真正分歧点不在年份，而在"能力提升后，人花在复查和纠错上的时间会不会一起下降"。
+    客户想要的是办成一件事，不一定是获得一项权限。同样，产品是否缺少一种能力，也不同于某笔订单是否值得定制开发。
   </div>
 </section>
 
-<!-- 7 -->
 <section class="item">
-  <span class="num">7</span><h3>硅谷101：融到钱的 AI 实验室，为什么可能被算力合同拖住</h3>
-  <p class="meta"><b>方向：</b>风险投资 / 算力经济学　<b>日期：</b>2026-12-03（节目，100 分钟）</p>
-  <p class="src"><b>来源：</b>硅谷101 节目（原始简报文本未附可点击链接）</p>
+  <span class="num">6</span><h3>问用户上一次怎么选，比问他通常想要什么更有用</h3>
+  <p class="meta"><b>方向：</b>产品研究 / 用户访谈　<b>日期：</b>2022-06-30（往期方法访谈，48 分钟）</p>
+  <p class="src"><b>来源：</b><a href="https://www.lennysnewsletter.com/p/teresa-torres-on-how-to-interview" target="_blank" rel="noopener">Lenny’s Podcast 对谈 Teresa Torres</a></p>
   <div class="block">
     <span class="tag">事实</span>
-    Menlo Ventures 合伙人 Deedy Das 以两类研究型初创对比：一类要证明独有技术能解决客户问题（如研究模型内部机制的 Goodfire），另一类替开发者持续维护不断变化的接入（如 OpenRouter）。他举例：初创签下多年算力合同，完成第一次大训练后若没有足够任务，闲置算力仍须照付；大厂即使单价相近，也更有机会用已有客户和渠道填上空档。
+    Torres 请主持人复述昨晚如何找节目。他起初只提到最后在 Disney+ 看了什么；顺着时间线回忆，才说出此前在另外两个平台都没选到片。她由此说明“机会－解决方案树”的用法：先定义想改善的结果，再找用户在哪一步遇到障碍，最后让不同解法竞争。
   </div>
   <div class="block">
-    <span class="tag tag-target">观点</span>
-    这是投资人基于自身案例的解释，不是对这些公司的财务审计；NeoLabs 能否成立属于他的判断。
+    <span class="tag tag-target">观点 / 未核实</span>
+    这个例子揭示了先前被省略的步骤，不能单凭一次访谈就认定推荐算法需要改。
   </div>
   <div class="block why">
     <span class="tag">为什么值得关注</span>
-    "买得到算力"与"用得满算力"是两笔账——这是评估 AI 基础设施投资时经常被忽略的一点。
+    访谈回答“问题发生在哪里”，实验才回答“这样改有没有用”。把两者分开，团队就不必把受访者随口提的功能直接排进开发计划。
   </div>
 </section>
 
