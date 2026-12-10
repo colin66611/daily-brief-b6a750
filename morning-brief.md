@@ -57,7 +57,7 @@
 
 **最值得听的是最后这一问。** 今天投票决定的是 **4%–4.25%**；会上提到的 **4.6%** 是参会者对 **2027 年末**适当政策利率预测的中位数，不是承诺，更不是美国十年期国债收益率。这场会说明的是美元融资环境，不是其他国家的房贷报价。
 
-回看：[05:00｜为什么要数有多少种东西在涨价](https://www.youtube.com/watch?v=_R5bWNkOOVY&t=300s) · [33:24｜判断就业先看哪个数](https://www.youtube.com/watch?v=_R5bWNkOOVY&t=2004s) · [35:25｜“更紧”和“已经紧”的区别](https://www.youtube.com/watch?v=_R5bWNkOOVY&t=2125s)
+回看：[05:00｜为什么要数有多少种东西在涨价](https://youtu.be/_R5bWNkOOVY?t=300s) · [33:24｜判断就业先看哪个数](https://youtu.be/_R5bWNkOOVY?t=2004s) · [35:25｜“更紧”和“已经紧”的区别](https://youtu.be/_R5bWNkOOVY?t=2125s)
 <!-- /section:news -->
 
 <!-- section:youtube -->
@@ -71,7 +71,7 @@
 
 访谈后半转回组织：目标可以看几十年，为什么今天的决定不能全都慢慢做？贝索斯把多数决定比作能走回来的“双向门”，做错了可以改；真正难以撤回的，才值得放慢。到了事实可以当场核对的时候，甚至不必等下一次评审。亚马逊周报显示客服电话等候不到一分钟，顾客却反复抱怨。贝索斯回忆，他在会上拨了自家客服，大家安静地等了许多分钟。**最值得记的不是“一通电话胜过所有数据”：一次电话不能推翻平均数，却足以让团队回头查，报表量的究竟是不是顾客经历的那段等待。**
 
-回看：[1:00:06｜什么决定可以先做再改](https://www.youtube.com/watch?v=DcWqzZ3I2cY&t=3606s) · [1:34:43｜会议室里拨给自家客服的电话](https://www.youtube.com/watch?v=DcWqzZ3I2cY&t=5683s) · [节目完整逐字稿](https://lexfridman.com/jeff-bezos-transcript/)
+回看：[1:00:06｜什么决定可以先做再改](https://youtu.be/DcWqzZ3I2cY?t=3606s) · [1:34:43｜会议室里拨给自家客服的电话](https://youtu.be/DcWqzZ3I2cY?t=5683s) · [节目完整逐字稿](https://lexfridman.com/jeff-bezos-transcript/)
 
 ### 经典沉淀二｜纳德拉：如果最大客户明天不用了，这座机房还能做什么？
 
@@ -81,7 +81,7 @@
 
 这个回答把访谈前面的硬件和后面的生意接上了：机房能接什么任务，取决于网络和调度软件；能接谁的任务，还取决于机房建在哪里，以及当地客户能否把数据放在那里。访谈最后谈各国对美国云公司的信任，就不再是题外话。**最值得记的是他判断云投资的反问：不要只问“有没有客户愿意包下这批机器”，还要问“这笔订单消失后，能把哪种工作搬进来？”** 这解释了微软当时的投资逻辑，不证明每座机房后来都赚到了钱。
 
-回看：[48:42｜云平台和单一客户托管的区别](https://www.youtube.com/watch?v=8-boBsWcr5A&t=2922s) · [1:10:30｜重资产生意为什么仍靠软件提高回报](https://www.youtube.com/watch?v=8-boBsWcr5A&t=4230s) · [节目完整逐字稿](https://www.dwarkesh.com/p/satya-nadella-2)
+回看：[48:42｜云平台和单一客户托管的区别](https://youtu.be/8-boBsWcr5A?t=2922s) · [1:10:30｜重资产生意为什么仍靠软件提高回报](https://youtu.be/8-boBsWcr5A?t=4230s) · [节目完整逐字稿](https://www.dwarkesh.com/p/satya-nadella-2)
 
 ### 深度前沿｜AI 实验室等 90 天再做下一代：从训练完成算，还是从外部第一次用上算？
 
@@ -91,7 +91,7 @@ Anthropic 的 Dario Amodei 提出一个减速办法：新模型训练好后，�
 
 他由此提出：模型经过必要的安全准备、可供外部使用后，再开始计算至少 90 天；不等全行业立规，一家公司也可以先自愿从 14 天试起。后半段讲的不只是找错：如果最强模型只留给少数公司的内部团队，它们既掌握工具，又能拿工具和所有客户竞争；如果落后者知道以后也能用到领先能力，抢第一的诱因也许会减弱。**最值得记的是，两个方案都能写成“等了 90 天”，但只有一个给了外部人 90 天提出反例。** 真实使用也会带来风险，所以他的主张不是“训练完就无条件公开”，更不是“开放就一定安全”。
 
-回看：[06:55｜真实使用能补上哪类评测盲点](https://www.youtube.com/watch?v=f-D4266zN_U&t=415s) · [22:27｜一家公司可以怎样从 14 天起步](https://www.youtube.com/watch?v=f-D4266zN_U&t=1347s) · [作者全文](https://www.dwarkesh.com/p/no-internal-external-gap)
+回看：[06:55｜真实使用能补上哪类评测盲点](https://youtu.be/f-D4266zN_U?t=415s) · [22:27｜一家公司可以怎样从 14 天起步](https://youtu.be/f-D4266zN_U?t=1347s) · [作者全文](https://www.dwarkesh.com/p/no-internal-external-gap)
 <!-- /section:youtube -->
 
 <!-- section:friday -->
