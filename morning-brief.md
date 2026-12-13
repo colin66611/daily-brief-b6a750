@@ -1,6 +1,6 @@
 # 晨间简报（每日更新）
 
-更新：2026-12-14 · 晨间 7 条（新闻 3 条、访谈 1 场、YouTube 策展 3 期）· 素材原刊 12 月 13 日 · 另附 12 月 11 日周五精读 · as_of 06:54（北京时间）
+更新：2026-12-14 · 晨间 7 条（新闻 3 条、访谈 1 场、YouTube 策展 3 期）· 素材原刊 12 月 13 日 · 另附 12 月 11 日周五精读 · as_of 07:19（北京时间）
 
 ## 给 AI 的指令（把本页链接发给 AI，或直接说「开始」）
 
@@ -71,7 +71,7 @@
 
 **日期**：2026-11-29（往期访谈）
 
-**来源**：[硅谷101 完整节目与章节，11 月 29 日，75 分钟](https://www.sv101.net/video/ptwS_o3JcRg) · [08:19 宕机后为什么自研](https://youtu.be/ptwS_o3JcRg?t=499s) · [48:31 口头需求与精确的软件行为](https://youtu.be/ptwS_o3JcRg?t=2911s)
+**来源**：[硅谷101 完整节目与章节，11 月 29 日，75 分钟](https://www.sv101.net/video/ptwS_o3JcRg) · [08:19 宕机后为什么自研](https://youtu.be/ptwS_o3JcRg?t=499s) · [48:31 口头需求与精确的软件行为](https://youtu.be/ptwS_o3JcRg?t=2911s)（YouTube 链接未验证）
 
 **事实**：Werner Vogels 从购物季网站宕机 12 小时说起：数据库在高峰期能否持续接单，成了亚马逊决定是否自研的依据。他把同一问法带到云、芯片和 AI，再谈小团队怎样对上线后的服务负责。
 
@@ -89,7 +89,7 @@
 
 **日期**：2011 年（TEDGlobal）
 
-**来源**：[完整视频](https://youtu.be/K5wCfYujRdE) · [TED 官方逐字稿](https://www.ted.com/talks/tim_harford_trial_error_and_the_god_complex/transcript?language=en) · [约 09:55，怎样一代代筛喷嘴](https://youtu.be/K5wCfYujRdE?t=595s) · [约 14:20，调换两列结果](https://youtu.be/K5wCfYujRdE?t=860s)
+**来源**：[完整视频](https://youtu.be/K5wCfYujRdE) · [TED 官方逐字稿](https://www.ted.com/talks/tim_harford_trial_error_and_the_god_complex/transcript?language=en) · [约 09:55，怎样一代代筛喷嘴](https://youtu.be/K5wCfYujRdE?t=595s) · [约 14:20，调换两列结果](https://youtu.be/K5wCfYujRdE?t=860s)（YouTube 链接未验证）
 
 **事实**：Tim Harford 从医生科克伦把两组病人的观察分别记下，讲到工厂每轮试十种喷嘴、选表现最好的一种继续改。最后，科克伦把尚不显著的初步结果调换标签，同事们对是否要终止试验给出了不同反应。
 
@@ -103,7 +103,7 @@
 
 **日期**：2012 年（TEDGlobal）
 
-**来源**：[完整视频](https://youtu.be/PY_kd46RfVE) · [TED 官方逐字稿](https://www.ted.com/talks/margaret_heffernan_dare_to_disagree/transcript?language=en) · [约 03:34，统计学家为何试图证明搭档错了](https://youtu.be/PY_kd46RfVE?t=214s) · [约 08:04，Joe 为什么差点辞职](https://youtu.be/PY_kd46RfVE?t=484s)
+**来源**：[完整视频](https://youtu.be/PY_kd46RfVE) · [TED 官方逐字稿](https://www.ted.com/talks/margaret_heffernan_dare_to_disagree/transcript?language=en) · [约 03:34，统计学家为何试图证明搭档错了](https://youtu.be/PY_kd46RfVE?t=214s) · [约 08:04，Joe 为什么差点辞职](https://youtu.be/PY_kd46RfVE?t=484s)（YouTube 链接未验证）
 
 **事实**：Margaret Heffernan 讲了两种团队。医生 Stewart 发现孕期 X 光检查与儿童癌症存在关联，统计学家 Kneale 主动尝试推翻她的解释。医疗器械经理 Joe 则担心设备容易误用，却以为只有自己担心；直到他开口，其他人才说出相同顾虑，团队随后改了设计。
 
@@ -117,7 +117,7 @@
 
 **日期**：2026-11-13
 
-**来源**：[完整视频](https://youtu.be/1NHPDzpfR6Y) · [作者全文与注释](https://www.dwarkesh.com/p/rsi) · [14:24，一次提速还是持续加速](https://youtu.be/1NHPDzpfR6Y?t=864s) · [36:44，谁来选衡量进步的指标](https://youtu.be/1NHPDzpfR6Y?t=2204s) · [39:58，实验算力会不会卡住](https://youtu.be/1NHPDzpfR6Y?t=2398s)
+**来源**：[完整视频](https://youtu.be/1NHPDzpfR6Y) · [作者全文与注释](https://www.dwarkesh.com/p/rsi) · [14:24，一次提速还是持续加速](https://youtu.be/1NHPDzpfR6Y?t=864s) · [36:44，谁来选衡量进步的指标](https://youtu.be/1NHPDzpfR6Y?t=2204s) · [39:58，实验算力会不会卡住](https://youtu.be/1NHPDzpfR6Y?t=2398s)（YouTube 与作者全文链接未验证）
 
 **事实**：Dwarkesh Patel 在自述文章中从数学证明谈到模型研发：如果每一步都能自动检查，多个助手就能并行尝试。比如先限定同一训练目标，再比较不同方案用了多少算力。他随后追问，小实验的指标能否代表大模型需要的能力，以及验证一个新想法要等多久。
 
