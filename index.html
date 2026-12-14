@@ -126,7 +126,7 @@
 
 <header>
   <h1>晨间简报</h1>
-  <p class="sub">更新：2026-12-14 · 晨间 7 条（新闻 3 条、访谈 1 场、YouTube 策展 3 期）· 素材原刊 12 月 13 日 · 另附 12 月 11 日周五精读 · as_of 07:19（北京时间）</p>
+  <p class="sub">更新：2026-12-14 · 每日内参 2 条（12 月 14 日，工程复盘 1 篇、播客 1 期）· YouTube 策展 3 期（12 月 13 日）· 另附 12 月 11 日周五精读 · as_of 08:44（北京时间）</p>
 
   <section class="ai-brief">
     <h2>给 AI 的指令（把本页链接发给 AI，或直接说「开始」）</h2>
@@ -152,26 +152,16 @@
 
 <nav aria-label="栏目"><a href="#news">每日内参</a> · <a href="#youtube">YouTube 策展</a> · <a href="#friday">周五精读</a></nav>
 <!-- section:news -->
-<section id="news" class="item"><h2>每日内参｜12 月 13 日原刊 · 晨间选读</h2>
-<section class="item"><span class="num">1</span><h3>1｜L2 已覆盖七成新乘用车，L3 仍在限定区域试点</h3><p class="meta">智能汽车准入｜2026-12-12</p><div class="src"><p><a href="http://www.chinanews.com.cn/cj/2026/12-12/10747403.shtml">人民日报 12 月 12 日第 03 版“解码‘十五五’专项规划”，中新网转载</a></p></div>
-<div class="block"><span class="tag">事实</span><p>据人民日报，2026 年前七个月，国内新售乘用车中有 72.34% 配备 L2 组合驾驶辅助。首批 L3 有条件自动驾驶车型已在特定区域试点。</p></div>
-<div class="block"><span class="tag">观点 / 未核实</span><p>两个数字口径不能混用。72.34% 统计的是新车配置；报道提到的 2030 年 L3 渗透率超过 35% 是大会预测。</p></div>
-<div class="block"><span class="tag">为什么值得关注</span><p>判断一款车能在哪里承担驾驶任务，要看批准区域、使用条件和驾驶人责任。累计测试里程不能代替这三项。</p></div>
+<section id="news" class="item"><h2>每日内参｜2026 年 12 月 14 日</h2>
+<section class="item"><span class="num">1</span><h3>1｜Expedia 怎样给旅行助手定及格线：引用真的存在，答案仍可能错</h3>
+<div class="block"><p><strong>英文补充 · 超出 48 小时窗口</strong>　旅行平台 Expedia 的工程团队原先集中给各个助手做评测。每加一种业务、每改一个指标，都得等同一个团队；偏偏不同产品对“答得好”的理解又不同。他们把决定权拆开：业务团队负责写清哪类错误不能放行、各项最低要达到什么水平；中央团队负责规定怎样出题、怎样证明评分可信。同一把尺子能在改动提交时和上线抽查时各用一次。<a href="https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group">团队署名工程复盘，LangChain 刊载，12 月 11 日</a></p></div>
+<div class="block"><p><strong>一项能照着做的验收</strong>　拿一条带出处的旅行答复，先用程序查每个引用是否真的来自本次检索；再逐句判断原文是否支持答复里的说法。第二步需要判断，团队先让人给样本打标签，用它校准负责判题的模型，模型才有资格参与放行。模型只给逐条判断和理由，比例与是否过线由程序计算。上线后，低分案例要经过人确认才进入开发题库；原来留作最后考试的题，不能拿去反复调答案。</p></div>
+<div class="block"><p><strong>证据边界</strong>　这是团队在工具供应商网站上披露的做法。需要标准答案的题只能在线下使用，现场抽查只复用其中能判的部分。它给了一个定义及格线的实例；没有新人、熟手的对照，也没有给出实施前后旅客订错行程的降幅。</p></div>
 </section>
-<section class="item"><span class="num">2</span><h3>2｜大众计划在德累斯顿研发车用芯片，量产另找代工厂</h3><p class="meta">车企战略与芯片供应｜2026-12-11</p><div class="src"><p><a href="http://www.chinanews.com.cn/gj/2026/12-12/10747272.shtml">中新网柏林 12 月 11 日电（12 月 12 日发布）</a></p></div>
-<div class="block"><span class="tag">事实</span><p>大众计划将已停止整车生产的德累斯顿“透明工厂”改为芯片研发基地。按公司设想，Lambda 51° 系列供未来车型的驾驶辅助、座舱和 AI 使用；当地做研发与原型，量产委托外部厂商。</p></div>
-<div class="block"><span class="tag">观点 / 未核实</span><p>中新网转述大众的说明。供应安全和降低成本是公司给出的动机；合作仍在谈，代工方、样片时间和实际成本尚未披露。</p></div>
-<div class="block"><span class="tag">为什么值得关注</span><p>车企想自行决定芯片要支持哪些功能，仍需代工伙伴把设计做出来。后续看合作签约、样片验证和量产合同，才能判断计划走了多远。</p></div>
-</section>
-<section class="item"><span class="num">3</span><h3>3｜商务部约谈通用等美国车企，关注网联车软硬件限制</h3><p class="meta">跨境汽车监管｜2026-12-12</p><div class="src"><p><a href="http://www.chinanews.com.cn/cj/2026/12-12/10747543.shtml">中新网 12 月 12 日报道</a></p></div>
-<div class="block"><span class="tag">事实</span><p>商务部发言人表示，已约谈通用汽车等企业，了解美国推动网联汽车相关法案的情况。按发言人介绍，拟议限制涉及中国网联车及相关软硬件在美国的进口、生产和销售。</p></div>
-<div class="block"><span class="tag">观点 / 未核实</span><p>报道记录了中方表态，未交代美国法案的具体审议阶段、最终适用范围或生效日期。</p></div>
-<div class="block"><span class="tag">为什么值得关注</span><p>评估车型影响时，整车、车载软件与硬件要分别对照适用条款。单凭约谈消息，还无法判断哪一款产品需要改动。</p></div>
-</section>
-<section class="item"><span class="num">4</span><h3>4｜亚马逊 CTO 谈新人用 AI 写代码：能解释故障，才知道该测什么</h3><p class="meta">工程管理与 AI 验收｜2026-11-29（往期访谈）</p><div class="src"><p><a href="https://www.sv101.net/video/ptwS_o3JcRg">硅谷101 完整节目与章节，11 月 29 日，75 分钟</a> · <a href="https://youtu.be/ptwS_o3JcRg?t=499s">08:19 宕机后为什么自研</a> · <a href="https://youtu.be/ptwS_o3JcRg?t=2911s">48:31 口头需求与精确的软件行为</a>（YouTube 链接未验证）</p></div>
-<div class="block"><span class="tag">事实</span><p>Werner Vogels 从购物季网站宕机 12 小时说起：数据库在高峰期能否持续接单，成了亚马逊决定是否自研的依据。他把同一问法带到云、芯片和 AI，再谈小团队怎样对上线后的服务负责。</p></div>
-<div class="block"><span class="tag">观点 / 未核实</span><p>这是受访者的工程经验。访谈没有对照实验，无法据此判断新人和熟手使用 AI 后谁进步更多。</p></div>
-<div class="block"><span class="tag">为什么值得关注</span><p>验收第一版时可以问：如果依赖服务变慢，用户会看到什么？让开发者先描述预期，再给出测试办法，能看出哪些行为已经想清楚。</p></div>
+<section class="item"><span class="num">2</span><h3>2｜硅谷101 对话两位 AI 研究者：谁来验证模型自己想出来的新点子？</h3>
+<div class="block"><p><strong>播客推荐 · 往期长访谈</strong>　主持人泓君对话 Apodex 的两位首席科学家杜少雷和李辈滨。这家 AI 公司想做一种能提出科学假设、再设法检验它们的模型。泓君问：如果 AI 的任务是提出没人解过的问题，再尝试回答，谁告诉它自己有没有进步？两位先从写代码讲起。程序能运行，部分错误有外部信号可查；他们也让不同助手交叉检查同一个结果。换到科学发现，情形就难了：即使几份答案一致，也可能只是在重复一个平庸的假设。于是话题从“能否答对”转到“值不值得问”。两位提出，起步时先给模型写下选择问题的原则，再用科学家对问题价值的判断校准它。理由是：如果上一轮提出的假设有偏差，下一轮却把它当作正确示范来学，几轮以后，模型会越来越擅长迎合自己的偏好。多找几个模型表决，也不能自动补上缺失的外部证据。嘉宾坦言，当时纠偏仍靠人手调。<a href="https://sv101.fireside.fm/255">硅谷101 E242 完整音频与节目笔记，7 月 5 日</a></p></div>
+<div class="block"><p><strong>最值得听的是两种时间尺度</strong>　嘉宾当时估计，最快半年可能跑通一次自我改进，多轮迭代仍能可靠地朝同一目标进步，则可能要两三年。这是受访者在 7 月的预测，节目没有拿出后来验证预测的结果。评价类似项目时，分开问两句就够具体：第一轮是谁定的好坏标准？到了第五轮，还有哪个独立于模型自己意见的检查能发现它跑偏？</p></div>
+<div class="block"><p><strong>按音频进度回听</strong>　14:29 为什么代码相对容易验证 · 36:18 如何验证超出既有经验的假设 · 57:25 一轮成功和持续可靠之间差在哪里。</p></div>
 </section>
 </section>
 <!-- /section:news -->
