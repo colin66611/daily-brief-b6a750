@@ -1,6 +1,6 @@
 # 晨间简报（每日更新）
 
-更新：2026-12-21 · 内容更新于 12 月 20 日：每日内参 2 条（今日要点 1 条、视频/播客推荐 1 期）· YouTube 策展 3 期（经典沉淀 2 期、深度前沿 1 期）· 周五精读 1 篇（12 月 18 日）· as_of 06:54（北京时间）
+更新：2026-12-21 · 每日内参 2 条（12 月 20 日）· YouTube 策展 3 期（12 月 20 日）· 周五精读 1 篇（12 月 18 日）· as_of 06:56（北京时间）
 
 ## 给 AI 的指令（把本页链接发给 AI，或直接说「开始」）
 
@@ -23,103 +23,69 @@
 <!-- section:news -->
 ## 每日内参｜2026 年 12 月 20 日原刊
 
-### 【今日要点】
+### 1｜高通买下 aiMotive：换一块智驾芯片，原来的测试场景还能带走吗？
 
-#### 高通买下 aiMotive：换一块智驾芯片，原来的测试场景还能带走吗？
+**方向 · 智驾仿真与并购　日期 · 2026-12-15 交割公告，12-19 中文报道**
 
-12 月 19 日中文报道；交割消息已于 12 月 15 日公布｜[IT 之家·问舟](https://www.ithome.com/1/044/529.htm)（⚠️ 转述） · [高通收购完成公告](https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon) · [路采重建工具说明](https://aimotive.com/aisim-world-extractor) · [仿真平台接口清单](https://aimotive.com/aisim-specifications)
+**来源**　[IT 之家·问舟（转述）](https://www.ithome.com/1/044/529.htm) · [高通收购完成公告](https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon) · [路采重建工具说明](https://aimotive.com/aisim-world-extractor) · [仿真平台接口清单](https://aimotive.com/aisim-specifications)
 
-5 月，车企集团 Stellantis 和高通扩大技术合作，双方当时签的还只是没有约束力的收购意向书。现在高通已从 Stellantis 手中买下 aiMotive。除了辅助驾驶和泊车软件，高通还拿到了处理道路数据、把真实地点重建成虚拟测试场景的工具，计划与自家的骁龙 Ride 智驾平台结合。
+**事实**　高通已从汽车集团 Stellantis 手中买下 aiMotive。双方 5 月还只签了不具约束力的收购意向书。随辅助驾驶软件一起转手的，还有把实车记录还原成虚拟路口的工具。测试人员可以改变其他车辆的行驶轨迹，把模拟的传感器信号送给真实控制器，看它在原路测没遇到的情况下如何反应。
 
-跟回放行车录像相比，这套叫 aiSim 的仿真工具多做了一步：它用实车采集的记录还原路口的三维环境，再让测试人员改写当时没发生的事。比如，原来的车在路口直行，现在让它提前变道。系统按新场景生成摄像头和激光雷达信号，实时送给接在台架上的真实控制器，观察它怎么反应。这就是硬件在环测试：道路是模拟的，做出判断的硬件是真的。
+**观点 / 未核实**　高通计划把这些工具与骁龙 Ride 平台结合。厂商列出了地图、交通事件和传感器接口，没承诺整套路口能原样迁到另一种芯片平台，也没宣布只能用高通芯片。
 
-**值得记住**　高通买到的不只是一套驾驶软件，还包括把一次路测变成一批可反复使用的考题的能力。能不能把这些考题带到下一代芯片上，要分开看。厂商列出了导入道路地图的格式、描述交通事件的标准和第三方传感器接口，却没有据此保证重建出的整套三维场景可以原样迁出。公告也没说工具只支持高通芯片。
+**为什么值得关注**　换芯成本可能藏在重建路口的工时里。采购验收时，可以让另一支团队拿同一套变道场景，换一块非高通控制器复跑，分别记下能直接搬走的文件、要重接的接口和必须重建的环境。这是验收设计，尚无这次跨平台复跑的结果。
 
-**怎么验收**　让供应商现场导入车企现有的一段路采记录，做出一个变道场景，再交给另一支团队，换一套非高通控制器台架复跑。分别记录哪些文件能直接复用、哪些接口要重接、哪些环境必须重建。若能搬走的只有路线和变道指令，最费工的路口重建仍要重做，换芯成本就不止一块板卡的价差。这是采购验收示例，不是已经完成的跨平台测试。
+### 2｜Atlassian 联合创始人谈 AI 研发：哪些改动可以不经人审？
 
-### 【视频/播客推荐】
+**方向 · AI 研发与人工审核　日期 · 2026-12-18 · Latent Space 访谈**
 
-#### Atlassian 联合创始人谈 AI 研发：哪些改动可以不经人审？
+**来源**　[节目与分章](https://latent.space/p/atlassian/) · [英文逐字字幕](https://rss.beehiiv.com/podcasts/transcriptions/01a2890f-b1fd-7797-a42a-25661d0370f3.vtt) · [中文访谈整理（二手转载）](https://m.sohu.com/a/1117028627_114984) · [DX 数据解读](https://getdx.com/blog/what-atlassian-s-ai-sdlc-index-shows-us-about-the-state-of-engineering/) · [原始图表及统计口径](https://www.atlassian.com/ai-sdlc-index) · [07:40 结对与委派](https://youtu.be/5AC_gIAjrtg?t=460s) · [16:06 演示片怎样做](https://youtu.be/5AC_gIAjrtg?t=966s) · [32:52 代码留存](https://youtu.be/5AC_gIAjrtg?t=1972s) · [38:41 谁来估点](https://youtu.be/5AC_gIAjrtg?t=2321s) · [46:06 哪些改动要审](https://youtu.be/5AC_gIAjrtg?t=2766s) · [50:12 批量执行前的小试验](https://youtu.be/5AC_gIAjrtg?t=3012s) · [51:20 浏览器里的编程](https://youtu.be/5AC_gIAjrtg?t=3080s)（YouTube 链接未验证）
 
-12 月 18 日｜Latent Space，约 56 分钟 · [节目与分章](https://latent.space/p/atlassian/) · [英文逐字字幕](https://rss.beehiiv.com/podcasts/transcriptions/01a2890f-b1fd-7797-a42a-25661d0370f3.vtt) · [中文访谈整理](https://m.sohu.com/a/1117028627_114984)（⚠️ 前排 InFront 整理，金融界转载） · [DX 数据解读](https://getdx.com/blog/what-atlassian-s-ai-sdlc-index-shows-us-about-the-state-of-engineering/) · [原始图表及统计口径](https://www.atlassian.com/ai-sdlc-index)
+**事实**　Atlassian 联合创始人 Mike Cannon-Brookes 说，团队能把软件操作自动制成多种语言的演示片，但还没做到软件一改，演示就跟着更新。产出加快后，多少成果真正留下？旗下研究团队 DX 的图表覆盖 227 家公司。2026 年 4 月至 10 月，开发者自报由 AI 编写的代码占比从 49% 升到 69.7%；按实际提交记录，AI 所写代码中后来保留的比例却从 79.9% 降至 68.2%。
 
-做项目协作软件的 Atlassian，为什么不相信关了灯、让 AI 自己干一整夜就能造出好软件？联合创始人兼首席执行官 Mike Cannon-Brookes 先给主持人肖恩·王举了一个开会的例子：带助手一起参会，你能当场补充和纠正；让它替你去，回来只交一份纪要，你就得另想办法知道它漏了什么。两种情形都叫「用了 AI」，人能介入的时机完全不同。
+**观点 / 未核实**　他倾向于直接交办做过多次的小修，探索新功能则先让助手给出几种方案，由人选方向。他没有给出免审比例。节目由 Atlassian 赞助，客户样本没有对照人工审核与免审的效果，删掉代码也可能只是正常重写。
 
-接下来他讲了公司内部的「故事工厂」。开发团队交付得越来越快，用户却连更新说明都读不完。团队把录屏工具 Loom 的桌面界面重做成可控制的网页模型。创意人员能指定点开哪个功能、配什么文字，再切换语言或深色模式，生成不同版本的演示片。每次软件改动都自动更新演示素材，这一步还没完全接通。
-
-要让助手知道某个改动为什么做，他们先把任务、文档、代码改动之间的关系整理好，再按权限找相关材料。主持人随后追问：做得更多，怎么判断有用？Atlassian 旗下工程效能调研团队 DX 给出了两条走势不同的曲线。覆盖 227 家公司的图表显示，2026 年 4 月到 10 月，开发者自报的 AI 编写代码占比从 49% 升到 69.7%。但工具根据实际提交记录统计，AI 写下的代码里后来仍保留的比例，4 月为 79.9%，9 月降到 58.9%，10 月回升到 68.2%。前一个数说的是用了多少，后一个数说的是留下多少。删改可能是正常重写，保留下来也不等于质量合格。
-
-两人在怎么给产出定价上有了分歧。主持人问，能否按团队估算任务难度的「故事点」付钱？Mike 反问，如果接单方自己估点，又按点收费，怎么防止点数膨胀？他判断高手和普通人的差距未必一直扩大，因为最有效的做法可以被别人学走。前提是高手愿意讲清楚，哪些工作能交出去、哪些必须自己盯着。
-
-他的答案是，反复做过的小修可以直接交办，探索中的原型先要几个选项，由人选方向。究竟多少改动可以免审，他说还不知道。他自己有过夜里派活、早上发现花掉几千美元的经历，复盘时先问：让助手重复一千次之前，有没有做足小规模试验？片尾他用自家的 AI 浏览器 Dia 举例，普通用户不用接触代码就能让助手临时做一个小程序。工具把执行藏了起来，决定要什么结果、何时停下来看，仍然是人的工作。
-
-**证据边界**　Atlassian 赞助节目并安排了采访。产品案例是当事人自述，DX 数据来自客户样本，不是无人审核与人工审核的对照试验。
-
-**最值得带走**　把「写得快」和「用得住」放在同一批改动上看。比如每周记下合入的代码里有多少由 AI 写成，30 天后再查这批 AI 代码还留下多少。若前者上升、后者下降，抽查被删掉的改动，分清是需求取消、正常重构，还是缺陷返工。30 天是便于团队复查的示例窗口，不是 DX 披露的统计周期。
-
-把那笔隔夜账单也变成一条能执行的规则：要批量跑上百次，先挑 3 到 5 个样本，包含正常、边界和本应拒绝执行的情况。让人核对结果和单次成本，尤其看助手碰到不该做的事会不会停。小样过关才放大批量；这一步用来拦住会被重复上百次的错误，不用来估计整体准确率。
-
-**回听**　[07:40 结对与委派](https://youtu.be/5AC_gIAjrtg?t=460s) · [16:06 演示片怎样做](https://youtu.be/5AC_gIAjrtg?t=966s) · [32:52 代码留存](https://youtu.be/5AC_gIAjrtg?t=1972s) · [38:41 谁来估点](https://youtu.be/5AC_gIAjrtg?t=2321s) · [46:06 哪些改动要审](https://youtu.be/5AC_gIAjrtg?t=2766s) · [50:12 批量执行前的小试验](https://youtu.be/5AC_gIAjrtg?t=3012s) · [51:20 浏览器里的编程](https://youtu.be/5AC_gIAjrtg?t=3080s)（YouTube 跳转未验证，时间可对照节目分章和英文字幕。）
+**为什么值得关注**　不能根据写了多少决定是否免审。可以抽查同一批后来被删的改动，把需求取消、正常重写和缺陷返工分开。若反复出错的恰是准备免审的小修，就有理由保留这道检查。
 <!-- /section:news -->
 
 <!-- section:youtube -->
 ## YouTube 策展｜2026 年 12 月 20 日原刊
 
-本期由课代表经 Antigravity 补出
+### 3｜Ernesto Sirolli：公开征集创业项目，最容易漏掉谁？
 
-前两期的时间链接跳到 TED 官方视频，与 YouTube 版片头长度不同。第三期按节目官方字幕定位。三份英文逐字稿均可读取，YouTube 播放链接未验证。
+**方向 · 经典沉淀 · 创业与需求访谈　日期 · 2012-11-26 · TED**
 
-### 经典沉淀｜Ernesto Sirolli：公开征集创业项目，最容易漏掉谁？
+**来源**　[YouTube 原片](https://www.youtube.com/watch?v=chXsLtHqfdM)（链接未验证） · [TED 官方英文逐字稿](https://www.ted.com/talks/ernesto_sirolli_want_to_help_someone_shut_up_and_listen/transcript?language=en)（时间点跳转至 TED 官方视频） · [01:02 赞比亚项目](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=62) · [05:13 创业促成法](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=313) · [07:04 公开会议漏掉了谁](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=424) · [08:14 西澳试点](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=494) · [13:46 保密与分工](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=826)
 
-TED 频道 · TEDxEQChCh 演讲 · 2012-11-26 发布
+**事实**　创业辅导者 Ernesto Sirolli 回忆，援助团队曾在赞比亚教人种菜，等到收成被河马吃光，才知道当地人早就清楚这种风险。后来他在西澳换了做法：先私下问人们已经在做什么。他帮一位熏鱼制作者联系餐厅，附近渔民听说后也找上门，几个人一起给金枪鱼找到了罐头厂以外的销路。
 
-一座城市重建，想知道当地人愿意投钱做什么，开一场意见征集会够吗？长期帮助小企业起步的 Ernesto Sirolli 认为，越是已经发现商机、准备拿自己的钱去试的人，越可能不愿当众讲出来。
+**观点 / 未核实**　他把这种做法称为「创业促成法」：承诺保密，让当事人提出项目，再帮他补产品、销售或管钱方面的短板。他认为，准备自己出钱试商机的人未必愿意在公开会上说出计划。这是实践者自述，不能据此断定公开咨询无效。
 
-他早年在赞比亚援助农业，团队带着种子去教人种菜，还得花钱请当地人参加。番茄快收成时，河马从河里上来吃光了果实。当地人早知道有这个风险。团队一直想的是怎么教，没问过他们为什么不在这里种。
+**为什么值得关注**　征集需求时，没发言的人也许早就动手了。请他私下演示上一次怎么填表、谁把表退了回来。如果卡在没人愿意确认最后的数字，自动填表只能让表更早送到同一个人手里。
 
-后来他在西澳试了个相反的办法，叫**创业促成法**：让当事人先说自己已经在做什么，帮忙的人承诺保密，一对一找出卡在哪一步，再帮他找人。第一个找他的人已在车库里做熏鱼，他帮忙把鱼卖进珀斯的餐厅。附近渔民听说后也来找他，几个人联手，找到了把金枪鱼卖到日本做寿司的渠道，不必再只卖给罐头厂。接着，农户也来了。
+### 4｜Seth Godin：卖新唱片，为什么瞄准高端音响用户却没卖好？
 
-这条转介绍的路径解释了他为什么反对只靠公开会议做规划。**先帮一个人解决真实难题，才有机会听到下一批人不愿公开说的计划。** 他最后把创业所需的本事拆成做产品、找销路、管钱，缺哪一项就找谁来补。这是他的实践经验，不能据此断定公开咨询无用，或一个人一定做不成生意。
+**方向 · 经典沉淀 · 产品定位与传播　日期 · 2003 年演讲，2007-04-05 TED 官网上线**
 
-**用在需求访谈里**，可以先请对方拿出上次自己做的那张表，讲讲填完交给谁、对方又退回来改了什么。如果真正卡住的是没人敢认最后那个数，再做一个自动填表工具，也只是让表更早送到同一个人手上。
+**来源**　[YouTube 原片](https://www.youtube.com/watch?v=xBIVlM435Zg)（链接未验证） · [TED 官方英文逐字稿](https://www.ted.com/talks/seth_godin_how_to_get_your_ideas_to_spread/transcript?language=en)（时间点跳转至 TED 官方视频） · [03:35 顾客为何不换品牌](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=215) · [06:19 紫牛](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=379) · [09:11 先找哪群人](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=551) · [14:31 豆奶的货架](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=871) · [15:28 唱片失败](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=928) · [15:46 谁还想听下一张](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=946)
 
-**回看**　[YouTube 原片](https://www.youtube.com/watch?v=chXsLtHqfdM) · [TED 官方英文逐字稿](https://www.ted.com/talks/ernesto_sirolli_want_to_help_someone_shut_up_and_listen/transcript?language=en) · [01:02 赞比亚项目](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=62) · [05:13 创业促成法](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=313) · [07:04 公开会议漏掉了谁](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=424) · [08:14 西澳试点](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=494) · [13:46 保密与分工](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=826)
+**事实**　营销作者 Seth Godin 从切片面包讲起：发明切片机器和改变购买习惯是两件事。面对太多选择，他自己买药也只拿惯用的牌子。他对比了两个例子：Silk 把豆奶放在牛奶旁，让挑早餐饮品的人一眼看到替代品；他自己却把新唱片卖给高端音响用户，结果没卖好。
 
-### 经典沉淀｜Seth Godin：卖新唱片，为什么瞄准高端音响用户却没卖好？
+**观点 / 未核实**　他把值得人主动转述的差异叫作「紫牛」。他认为自己把追求音质误当成了愿意试听新作品。演讲没有单独测算货架位置对销量的影响，也不能断言音响爱好者普遍排斥新音乐。
 
-TED · 2003 年演讲 · 2007-04-05 官网上线
+**为什么值得关注**　判断谁是第一批读者，可以看对方把文章转给谁。与一句「写得好」相比，「我转给刚接手团队的同事了，他明天怎么跟原来的同级谈绩效？」既指出了读者，也给出了下一篇的题目。
 
-营销作者 Seth Godin 做过一张采用新音频格式的唱片，专门卖给拥有昂贵音响的人，结果失败了。他把两种兴趣当成了一种：愿意为音质花钱，和愿意试听陌生的新作品。
+### 5｜LangChain：人离开键盘后，为什么可能更需要分工明确的 AI 助手？
 
-他从切片面包讲起：造出能把面包切好的机器，和让顾客养成买切片面包的习惯，是两件事。过去，厂商买电视广告吸引注意，借此争取铺货，赚到钱再投广告。可当人们有太多选择，忽略广告反而最省事。他自己感冒去买药，照旧拿熟悉的黄盒子，旁边蓝盒子的厂商花了多少钱，对他毫无影响。
+**方向 · 深度前沿 · 多助手协作与反馈　日期 · 2026-12-17 · Latent Space 访谈**
 
-他把另一条路叫作**紫牛**。路边常见的牛没人多看一眼，紫色的牛会让人停下，回去还想讲给别人听。做产品时得再追问一句：谁会觉得这点差别值得讲？他举的例子是 Silk 豆奶。把它摆到冷藏柜一排牛奶旁边，正在挑早餐饮品的人一眼就能看出，这里还有个不同的选择。
+**来源**　[YouTube 原片](https://www.youtube.com/watch?v=SX1e13JPYvA) · [节目官网（点 Read transcript）](https://latent.space/p/langchain-agents/) · [完整英文字幕（VTT）](https://rss.beehiiv.com/podcasts/transcriptions/01a28361-39f7-7637-b2f4-a532cd18bd3a.vtt) · [14:50 提醒的分寸](https://youtu.be/SX1e13JPYvA?t=890s) · [15:37 按什么分工](https://youtu.be/SX1e13JPYvA?t=937s) · [24:11 重要邮件进入同一队列](https://youtu.be/SX1e13JPYvA?t=1451s) · [30:14 三个助手要不要合并](https://youtu.be/SX1e13JPYvA?t=1814s) · [35:42 人在场与离场](https://youtu.be/SX1e13JPYvA?t=2142s) · [37:54 个人偏好与共识](https://youtu.be/SX1e13JPYvA?t=2274s) · [42:45 事实与做法](https://youtu.be/SX1e13JPYvA?t=2565s) · [47:31 从执行记录找错](https://youtu.be/SX1e13JPYvA?t=2851s) · [50:08 谁批准修改](https://youtu.be/SX1e13JPYvA?t=3008s) · [54:18 遗漏的需求](https://youtu.be/SX1e13JPYvA?t=3258s) · [1:08:24 做幻灯片要换助手](https://youtu.be/SX1e13JPYvA?t=4104s) · [1:09:22 录音与同意](https://youtu.be/SX1e13JPYvA?t=4162s) · [1:17:19 常驻助手的门槛](https://youtu.be/SX1e13JPYvA?t=4639s)（YouTube 链接未验证）
 
-从远道也要去看的建筑，讲到自己没卖好的唱片，他把判断落在一个问题上：**谁会主动问你，下一次还有什么？** 他最后展示的小镇巨型灯雕塑还只是设计图，能想象它引人注意，不等于已经证明它能带来游客。这些案例也没分离出陈列、价格和广告各自对销量的影响。
+**事实**　LangChain 的 Harrison Chase 和 Julia Schottenstein 说，员工查客户资料用销售助手，做幻灯片却要自己把资料搬给内容助手。团队因此在讨论，要不要把两者与通用助手 Robin 合并。另一件事已经在做：销售助手把重要来信送到工作聊天窗口，使用者不用再专门翻邮箱。
 
-**做内容时，可以分开看两种回应。** 一位读者说「讲得好」，另一位把文章转给刚接手团队的同事，并追问「他明天第一次跟原来的同级谈绩效，该怎么开口？」后者既说出了谁会转给谁，也给了下一篇值得写的题目。
+**观点 / 未核实**　Chase 认为，人在场时能随时补充背景，通用助手方便；人离开后，按工作步骤分工可能更合适。例如，按「处理询价」教一次跟进规则，比给每个客户的助手各教一次更容易复用。但个人偏好不能自动成为团队规则。助手能从运行记录中提议修改和复测样例，改程序仍须人批准。访谈没有公布合并前后的对照数据。
 
-**回看**　[YouTube 原片](https://www.youtube.com/watch?v=xBIVlM435Zg) · [TED 官方英文逐字稿](https://www.ted.com/talks/seth_godin_how_to_get_your_ideas_to_spread/transcript?language=en) · [03:35 顾客为何不换品牌](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=215) · [06:19 紫牛](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=379) · [09:11 先找哪群人](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=551) · [14:31 豆奶的货架](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=871) · [15:28 唱片失败](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=928) · [15:46 谁还想听下一张](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=946)
-
-### 深度前沿｜LangChain：人离开键盘后，为什么可能更需要分工明确的 AI 助手？
-
-Latent Space · Harrison Chase、Julia Schottenstein · 2026-12-17 新上线 · 约 80 分钟
-
-做 AI 助手开发工具的 LangChain，自己也在为切换助手犯难。销售助手查到了潜在客户的资料，想把它做成一页好看的幻灯片，人还得把资料搬给内容助手。公司还有一个从写程序起家、如今能做多种工作的助手 Robin。既然人要来回搬，为什么不把三个合成一个？
-
-两位嘉宾先解释了工作本身的变化。让助手查一封邮件，查到就结束。让它长期盯住值得立即跟进的机会，它得自己判断哪些事值得打断人。他们的销售助手会从邮箱挑出重要来信，推到使用者平时就看的工作聊天窗口。把消息送过去很容易，难的是既别漏掉要紧事，也别让人看烦了，干脆关掉提醒。
-
-怎么教它拿捏分寸？Chase 转述了销售助手公司 Actively 的思路：**按人能教清楚的做法来分工。** 哪家公司买过什么，通常查客户档案就知道。收到主动询价该怎么跟、第一次联系陌生客户该怎么写，经验却常在人脑子里。每个客户配一个助手，销售教会了甲客户的助手，乙客户的还得再教。按「处理询价」这类工作来教，同一条纠正才有机会跨客户复用。
-
-回到三个助手要不要合并，Chase 的初步判断是看人是否在场。人在键盘前，任务会临时拐弯，人能补充背景，通用助手方便。人离开后，后台反复做同一类事，专门助手可能更合适，得事先说清该查什么、能替谁做决定。不同岗位可以共用一套运行工具，同时保留各自审核邮件、审查程序改动的界面。团队还在权衡，没有给出合并前后的效果对照。
-
-后半场追问，助手怎么从纠正里学到东西？他们区分了「发生过什么」和「下次怎么做」。前者是事实，后者可以写成可复用的操作说明。他们还没有找到可靠的办法，让助手自己更新这些说明，尤其要分清个人偏好和全公司约定。他们的工具 LangSmith Engine 会把助手每次做了什么的记录放在一起，找出反复出现的问题，提出修改方案和复测样例。人仍要批准程序改动。从这些记录里还能看出，有些请求反复落空，是因为产品压根没提供那项功能。
-
-最后，话题从企业共用的工具转到随身录音设备：一个人愿意让助手记住谈话，不代表对方同意被记录。企业里的常驻助手也绕不开同样的问题：它代表谁、能读什么、能做什么？嘉宾把能长期自主决策的助手说成还在试的方向，没有声称它已能自己修正所有错误。
-
-**最值得分开验收的是：人能不能少切窗口，以及助手有没有漏掉需要人拍板的事。** 下面是据此设计的测试，不是访谈公布的成绩。取同一批历史消息，先由负责人标出哪些当时必须由他决定、最迟何时决定。分别用原来分散的提醒和合并后的待决清单回放，数一数要切几次窗口才能处理完，再看所有需要拍板的事里，有几件到期前没出现。只看弹窗少了多少，会把漏报也算成进步。
-
-**回看**　[YouTube 原片](https://www.youtube.com/watch?v=SX1e13JPYvA) · [节目官网（点 Read transcript）](https://latent.space/p/langchain-agents/) · [完整英文字幕（VTT）](https://rss.beehiiv.com/podcasts/transcriptions/01a28361-39f7-7637-b2f4-a532cd18bd3a.vtt) · [14:50 提醒的分寸](https://youtu.be/SX1e13JPYvA?t=890s) · [15:37 按什么分工](https://youtu.be/SX1e13JPYvA?t=937s) · [24:11 重要邮件进入同一队列](https://youtu.be/SX1e13JPYvA?t=1451s) · [30:14 三个助手要不要合并](https://youtu.be/SX1e13JPYvA?t=1814s) · [35:42 人在场与离场](https://youtu.be/SX1e13JPYvA?t=2142s) · [37:54 个人偏好与共识](https://youtu.be/SX1e13JPYvA?t=2274s) · [42:45 事实与做法](https://youtu.be/SX1e13JPYvA?t=2565s) · [47:31 从执行记录找错](https://youtu.be/SX1e13JPYvA?t=2851s) · [50:08 谁批准修改](https://youtu.be/SX1e13JPYvA?t=3008s) · [54:18 遗漏的需求](https://youtu.be/SX1e13JPYvA?t=3258s) · [1:08:24 做幻灯片要换助手](https://youtu.be/SX1e13JPYvA?t=4104s) · [1:09:22 录音与同意](https://youtu.be/SX1e13JPYvA?t=4162s) · [1:17:19 常驻助手的门槛](https://youtu.be/SX1e13JPYvA?t=4639s)
+**为什么值得关注**　可以用同一批历史消息回放两种提醒方式。先由负责人标出必须由他决定的事项和截止时间，再数处理完要切换几次窗口、全部待决事项中有几件没在到期前出现。只数弹窗少了多少，会把漏报也算成进步。
 <!-- /section:youtube -->
 
 <!-- section:friday -->
