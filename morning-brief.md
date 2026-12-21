@@ -1,6 +1,6 @@
 # 晨间简报（每日更新）
 
-更新：2026-12-21 · 每日内参 5 条（12 月 21 日）· YouTube 策展 3 期（12 月 20 日）· 周五精读 1 篇（12 月 18 日）· as_of 08:51（北京时间）
+更新：2026-12-21 · 每日内参 5 条（12 月 21 日）· YouTube 策展 3 期（12 月 21 日）· 周五精读 1 篇（12 月 18 日）· as_of 21:49（北京时间）
 
 ## 给 AI 的指令（把本页链接发给 AI，或直接说「开始」）
 
@@ -85,43 +85,67 @@
 <!-- /section:news -->
 
 <!-- section:youtube -->
-## YouTube 策展｜2026 年 12 月 20 日原刊
+## YouTube 策展｜2026 年 12 月 21 日原刊
 
-### 6｜Ernesto Sirolli：公开征集创业项目，最容易漏掉谁？
+本期由课代表经 Antigravity 补出
 
-**方向 · 经典沉淀 · 创业与需求访谈　日期 · 2012-11-26 · TED**
+正文由课代表据三份官方英文逐字稿撰写，每期末尾均附原文。前两期的时间链接跳到 TED 官方视频；第三期按节目逐字稿里的 YouTube 链接定位，与音频版计时不同。YouTube 播放链接未验证。
 
-**来源**　[YouTube 原片](https://www.youtube.com/watch?v=chXsLtHqfdM)（链接未验证） · [TED 官方英文逐字稿](https://www.ted.com/talks/ernesto_sirolli_want_to_help_someone_shut_up_and_listen/transcript?language=en)（时间点跳转至 TED 官方视频） · [01:02 赞比亚项目](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=62) · [05:13 创业促成法](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=313) · [07:04 公开会议漏掉了谁](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=424) · [08:14 西澳试点](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=494) · [13:46 保密与分工](https://py.tedcdn.com/consus/projects/00/03/73/005/products/2012-ernesto-sirolli-005-fallback-41afbc4f7c07b33a493437a64a53e6ed-1200k.mp4#t=826)
+### 6｜经典沉淀｜Yves Morieux：车好不好修，为什么要让设计师去管保修预算？
 
-**事实**　创业辅导者 Ernesto Sirolli 回忆，援助团队曾在赞比亚教人种菜，等到收成被河马吃光，才知道当地人早就清楚这种风险。后来他在西澳换了做法：先私下问人们已经在做什么。他帮一位熏鱼制作者联系餐厅，附近渔民听说后也找上门，几个人一起给金枪鱼找到了罐头厂以外的销路。
+TED · 2014-01-23 · 约 12 分钟 · 组织协作
 
-**观点 / 未核实**　他把这种做法称为「创业促成法」：承诺保密，让当事人提出项目，再帮他补产品、销售或管钱方面的短板。他认为，准备自己出钱试商机的人未必愿意在公开会上说出计划。这是实践者自述，不能据此断定公开咨询无效。
+顾客要求更长的保修期，一家车企发现，车难不难修，直接影响自己要承担多少维修费。管理顾问 Yves Morieux 举了个假设：设计师布线时挪一点位置，可能就决定了售后换一盏灯要不要先拆发动机。他想解释的是：为什么公司为每个新要求都配了专人，员工越来越忙，效率和工作热情却没跟着上去？
 
-**为什么值得关注**　征集需求时，没发言的人也许早就动手了。请他私下演示上一次怎么填表、谁把表退了回来。如果卡在没人愿意确认最后的数字，自动填表只能让表更早送到同一个人手里。
+这家车企设了专人管可维修性，配上流程、打分表和奖金。原来已有 25 个考核指标，浮动收入最多占总报酬两成。按他在台上的简化算法，均分给 26 项，新指标只影响总报酬的约 0.8%。他说，设计师没因此改变选择，倒多了一批人要互相协调。
 
-### 7｜Seth Godin：卖新唱片，为什么瞄准高端音响用户却没卖好？
+那就让大家关系更好？他拿自己家打比方：两个人都不想让对方迁就，就买两台电视。公司里也会为了回避取舍而重复投入。银行的前台和后台谈不拢，再加一个中间部门，原来一处要交接，现在变两处。在他看来，最后还得靠员工额外出力，补上部门之间没谈妥的事。
 
-**方向 · 经典沉淀 · 产品定位与传播　日期 · 2003 年演讲，2007-04-05 TED 官网上线**
+他把六条替代规则叫作「智能简化」。先让设计师看见维修工实际怎样拆车，让现有经理有权协调取舍，也给一线做决定的余地。再让做决定的人承担后果，撤掉那些只为绕开协作而设的重复配置，追究该求助却不说、该帮忙却不帮的行为。那家车企告诉设计师：三年后新车上市，你们就去售后管保修预算。演讲没有公布后来省下多少钱。
 
-**来源**　[YouTube 原片](https://www.youtube.com/watch?v=xBIVlM435Zg)（链接未验证） · [TED 官方英文逐字稿](https://www.ted.com/talks/seth_godin_how_to_get_your_ideas_to_spread/transcript?language=en)（时间点跳转至 TED 官方视频） · [03:35 顾客为何不换品牌](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=215) · [06:19 紫牛](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=379) · [09:11 先找哪群人](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=551) · [14:31 豆奶的货架](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=871) · [15:28 唱片失败](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=928) · [15:46 谁还想听下一张](https://py.tedcdn.com/consus/projects/00/15/98/009/products/2003-seth-godin-009-fallback-2a292d7fe1522ff1acb5b9efbbc6373d-1200k.mp4#t=946)
+**最值得记的是，设计师什么时候还有机会改那根线。** 等保修报表出来，设计早就定了。把这个思路用在设计评审上，可以请维修人员按图演示一次换灯，现场列出要拆的部件，再由能改布线的人决定怎么取舍。比起再签一张「已考虑维修性」的表，这样更容易看出哪一步本来可以省掉。
 
-**事实**　营销作者 Seth Godin 从切片面包讲起：发明切片机器和改变购买习惯是两件事。面对太多选择，他自己买药也只拿惯用的牌子。他对比了两个例子：Silk 把豆奶放在牛奶旁，让挑早餐饮品的人一眼看到替代品；他自己却把新唱片卖给高端音响用户，结果没卖好。
+**回看**　[YouTube 原片](https://www.youtube.com/watch?v=0MD4Ymjyc2I) · [TED 官方英文逐字稿](https://www.ted.com/talks/yves_morieux_as_work_gets_more_complex_6_rules_to_simplify/transcript?language=en) · [02:43 车企保修](https://py.tedcdn.com/consus/projects/00/17/36/004/products/2013s-yves-morieux-004-fallback-9fb57d7a57686afef08e7f5e972cd2b7-1200k.mp4#t=163) · [03:54 第 26 项指标](https://py.tedcdn.com/consus/projects/00/17/36/004/products/2013s-yves-morieux-004-fallback-9fb57d7a57686afef08e7f5e972cd2b7-1200k.mp4#t=234) · [05:57 中间再加一层](https://py.tedcdn.com/consus/projects/00/17/36/004/products/2013s-yves-morieux-004-fallback-9fb57d7a57686afef08e7f5e972cd2b7-1200k.mp4#t=357) · [07:23 六条简化规则](https://py.tedcdn.com/consus/projects/00/17/36/004/products/2013s-yves-morieux-004-fallback-9fb57d7a57686afef08e7f5e972cd2b7-1200k.mp4#t=443) · [09:10 让设计师管保修预算](https://py.tedcdn.com/consus/projects/00/17/36/004/products/2013s-yves-morieux-004-fallback-9fb57d7a57686afef08e7f5e972cd2b7-1200k.mp4#t=550) · [10:20 什么时候该追责](https://py.tedcdn.com/consus/projects/00/17/36/004/products/2013s-yves-morieux-004-fallback-9fb57d7a57686afef08e7f5e972cd2b7-1200k.mp4#t=620)
 
-**观点 / 未核实**　他把值得人主动转述的差异叫作「紫牛」。他认为自己把追求音质误当成了愿意试听新作品。演讲没有单独测算货架位置对销量的影响，也不能断言音响爱好者普遍排斥新音乐。
+### 7｜经典沉淀｜Knut Haanaes：老产品还在赚钱，新项目总在换，哪边更危险？
 
-**为什么值得关注**　判断谁是第一批读者，可以看对方把文章转给谁。与一句「写得好」相比，「我转给刚接手团队的同事了，他明天怎么跟原来的同级谈绩效？」既指出了读者，也给出了下一篇的题目。
+TED · 2016-03-31 · 约 10 分半 · 商业战略
 
-### 8｜LangChain：人离开键盘后，为什么可能更需要分工明确的 AI 助手？
+瑞典机械计算器厂商 Facit 的工程师，已经在用便宜的日本电子计算器核对自家产品的结果，公司却继续押注机械计算器。战略学者 Knut Haanaes 用这个反差提出一个问题：一家企业连替代品都用上了，为什么还转不过身？
 
-**方向 · 深度前沿 · 多助手协作与反馈　日期 · 2026-12-17 · Latent Space 访谈**
+他接着讲了走向另一个极端的企业。他称它为 OncoSearch（化名）。这家公司不断尝试新的诊疗方案，总觉得再改一版就会更好。按他的回忆，等不到产品达到够用的水平，原来的方向就过时了。一家迟迟不换方向，一家没有给任何方向足够时间。
 
-**来源**　[YouTube 原片](https://www.youtube.com/watch?v=SX1e13JPYvA) · [节目官网（点 Read transcript）](https://latent.space/p/langchain-agents/) · [完整英文字幕（VTT）](https://rss.beehiiv.com/podcasts/transcriptions/01a28361-39f7-7637-b2f4-a532cd18bd3a.vtt) · [14:50 提醒的分寸](https://youtu.be/SX1e13JPYvA?t=890s) · [15:37 按什么分工](https://youtu.be/SX1e13JPYvA?t=937s) · [24:11 重要邮件进入同一队列](https://youtu.be/SX1e13JPYvA?t=1451s) · [30:14 三个助手要不要合并](https://youtu.be/SX1e13JPYvA?t=1814s) · [35:42 人在场与离场](https://youtu.be/SX1e13JPYvA?t=2142s) · [37:54 个人偏好与共识](https://youtu.be/SX1e13JPYvA?t=2274s) · [42:45 事实与做法](https://youtu.be/SX1e13JPYvA?t=2565s) · [47:31 从执行记录找错](https://youtu.be/SX1e13JPYvA?t=2851s) · [50:08 谁批准修改](https://youtu.be/SX1e13JPYvA?t=3008s) · [54:18 遗漏的需求](https://youtu.be/SX1e13JPYvA?t=3258s) · [1:08:24 做幻灯片要换助手](https://youtu.be/SX1e13JPYvA?t=4104s) · [1:09:22 录音与同意](https://youtu.be/SX1e13JPYvA?t=4162s) · [1:17:19 常驻助手的门槛](https://youtu.be/SX1e13JPYvA?t=4639s)（YouTube 链接未验证）
+他借用组织学者詹姆斯·马奇的「探索与利用」来解释。探索要试出哪条新路能走，回报不确定；利用是把已经会做的事做得更快、更便宜。旧业务越熟练，下一笔投入就越容易在那里见效，久而久之会陷入「成功陷阱」。反过来，每当要把新点子做成可交付的产品，就换下一个点子，又会落入「永远在寻找」的陷阱。
 
-**事实**　LangChain 的 Harrison Chase 和 Julia Schottenstein 说，员工查客户资料用销售助手，做幻灯片却要自己把资料搬给内容助手。团队因此在讨论，要不要把两者与通用助手 Robin 合并。另一件事已经在做：销售助手把重要来信送到工作聊天窗口，使用者不用再专门翻邮箱。
+他赞赏视频服务商 Netflix 在原有发行方式还能赚钱时就开始准备下一种方式。既要看未来一年靠什么付账，也要看十年后靠什么继续做生意，让持不同意见的人挑战眼下最成功的做法。他没给两类投入开一个通用比例，最后反问：哪里已经在靠惯性运转？上一次试新东西，究竟改变了你什么？
 
-**观点 / 未核实**　Chase 认为，人在场时能随时补充背景，通用助手方便；人离开后，按工作步骤分工可能更合适。例如，按「处理询价」教一次跟进规则，比给每个客户的助手各教一次更容易复用。但个人偏好不能自动成为团队规则。助手能从运行记录中提议修改和复测样例，改程序仍须人批准。访谈没有公布合并前后的对照数据。
+**最值得带走的是两个能区分这两种处境的问题。** 看老产品，问「团队自己已经在用谁的东西替代它？」看新产品，问「上次换方向，是因为用户试过后否定了它，还是压根没交到用户手里？」如果员工已经转向替代品，老产品团队就该早点试新路；如果用户连第一版都没见过，新产品团队更需要先交出一版。
 
-**为什么值得关注**　可以用同一批历史消息回放两种提醒方式。先由负责人标出必须由他决定的事项和截止时间，再数处理完要切换几次窗口、全部待决事项中有几件没在到期前出现。只数弹窗少了多少，会把漏报也算成进步。
+**回看**　[YouTube 原片](https://www.youtube.com/watch?v=XVXmYD0UPRQ) · [TED 官方英文逐字稿](https://www.ted.com/talks/knut_haanaes_two_reasons_companies_fail_and_how_to_avoid_them/transcript?language=en) · [00:29 机械计算器](https://py.tedcdn.com/consus/projects/00/25/94/006/products/2015s-knut-haanaes-006-fallback-1a943085afc117aa7d3240f14e5191e3-1200k.mp4#t=29) · [01:22 总在追新](https://py.tedcdn.com/consus/projects/00/25/94/006/products/2015s-knut-haanaes-006-fallback-1a943085afc117aa7d3240f14e5191e3-1200k.mp4#t=82) · [02:05 探索与利用](https://py.tedcdn.com/consus/projects/00/25/94/006/products/2015s-knut-haanaes-006-fallback-1a943085afc117aa7d3240f14e5191e3-1200k.mp4#t=125) · [05:39 永远在找下一个](https://py.tedcdn.com/consus/projects/00/25/94/006/products/2015s-knut-haanaes-006-fallback-1a943085afc117aa7d3240f14e5191e3-1200k.mp4#t=339) · [06:30 成功陷阱](https://py.tedcdn.com/consus/projects/00/25/94/006/products/2015s-knut-haanaes-006-fallback-1a943085afc117aa7d3240f14e5191e3-1200k.mp4#t=390) · [07:07 危机前换挡](https://py.tedcdn.com/consus/projects/00/25/94/006/products/2015s-knut-haanaes-006-fallback-1a943085afc117aa7d3240f14e5191e3-1200k.mp4#t=427) · [09:28 两个自查问题](https://py.tedcdn.com/consus/projects/00/25/94/006/products/2015s-knut-haanaes-006-fallback-1a943085afc117aa7d3240f14e5191e3-1200k.mp4#t=568)
+
+### 8｜深度前沿｜Claude Code 团队说代码已全由 AI 写，工程师还要判断什么？
+
+Lex Fridman Podcast 第 507 期 · 2026-12-20 新上线 · 约 153 分钟 · AI 工程与招聘
+
+Boris Cherny 在人工智能公司 Anthropic 负责开发编程助手 Claude Code。他说，这个产品的代码已经全部由 AI 编写。主持人 Lex Fridman 追问，从冒出一个想法到用户真的用上它，还有哪些事要人来做？同场的 Katelyn Lesse 负责运营 Claude 的底层平台。她面对的是来自不同地区、不同云服务商的请求，这些请求要在系统改造时照常得到处理。
+
+Cherny 用编程工具的演变解释自己的感受：从给机器接线到打孔卡，再到用更接近人话的语言写程序，人表达意图的方式一直在变。如今他可以直接口述想法，甚至有过一次自己都忘了的开发经历。头天晚上随口对助手提了个想法，第二天他在内部群里夸新功能好用，同事却说：「提需求的好像就是你。」原来助手已经写好功能，其他助手分别审查代码、安全和隐私，通过检查后批准合入。**他看到的是员工试用版，还没到向所有用户开放这一步。**
+
+写得快，人的注意力却成了限制。Cherny 以前开到第六个对话窗口，第一个又要他回来答问题。他介绍了按项目组织对话的 Projects 功能：以一整个应用为单位，人只跟项目对话，下面的助手自己分工，需要人介入时才说「我做了什么，现在需要你帮什么」。Lesse 还提出，助手可以分成干活的、给结果打分并要求重做的、遇到难题才请教的。多开几个窗口，可能只增加了干活的人，未必有人负责判断结果。
+
+Lesse 则把同时能做多少事和一件事要做多久分开来看。她举例，一个五人团队可能同时在做十到二十个项目。可如果一项改动要先在 1% 的范围内试运行一天，观察有没有异常再逐步扩大范围，这一天仍要过完。人可以趁这段时间推进别的事。这个例子解释了为什么能同时做更多事，不能证明每个项目都更早交付。
+
+如果助手能接手越来越多的活，团队还怎么挑工程师？Lesse 说，他们撤下了传统编程面试，还在试几种替代办法：让候选人和 AI 一起修一个现有系统，或从零做出东西，再解释它为什么能工作。她仍然看重懂大型网络的工程师，也建议年轻人学懂自己日常工具下面那一层。团队可以边提供服务边换掉底层程序，用的是此前并不熟悉的编程语言，但判断系统哪里慢、哪些行为不能变，仍需要经验。
+
+怎么知道改对了？Lesse 说，新版模型发布前，他们会请接入服务的客户拿自己的考题跑一遍。法律等行业早已针对真实工作设计了测试，开发方很难替每个行业重做一套。Cherny 则想把反复出现的评审意见变成自动检查。他以前就把自己提的意见逐条记进表格，同一类问题提多了，就写一条规则让机器去查。
+
+让助手自己从纠正里学规矩，难点恰好在于哪些意见值得重复使用。早期用户说「把这个按钮改成红色」，助手有时会记成「按钮都该是红色」。Cherny 说，他们花了大量训练功夫去教它分辨哪些话能举一反三，存取记忆本身倒只用了可搜索的文本文件。
+
+最后两人谈起自动化以后还有什么工作。Lesse 认为，新能力会让人想到过去根本不敢提的问题。Cherny 举过一个例子：他为家人做了个应用，又让助手加了一张需求表单，家人自己提要求，助手就能修改并送回试用版。他期待原本小到没人愿意花钱请工程师做的软件，今后能由使用者自己做出来。这是对未来的判断；访谈没有提供团队交付提速多少倍的对照数据。
+
+**最值得试的是让候选人演示一次「不该照做」。** 这是根据访谈设计的验收题，并非他们公布的面试原题。先请候选人把这一个按钮改红，再让助手新建另一页。第二页没提颜色，应该遵循原有设计。若两页全变红，能否找出哪条局部要求被记成了通用规则？修完再让助手生成第三页，同时确认第一页的红色还在。这样既能看到他能不能交出第一版，也能看到他知不知道改动应该停在哪里。
+
+**回看**　[YouTube 原片](https://www.youtube.com/watch?v=Ghu6Od2nCuA) · [节目页](https://lexfridman.com/boris-cherny-katelyn-lesse/) · [节目官方英文逐字稿](https://lexfridman.com/boris-cherny-katelyn-lesse-transcript/) · [03:34 产品与平台的差别](https://youtu.be/Ghu6Od2nCuA?t=214s) · [05:08 谁写代码](https://youtu.be/Ghu6Od2nCuA?t=308s) · [37:19 第六个窗口](https://youtu.be/Ghu6Od2nCuA?t=2239s) · [39:30 按项目交互](https://youtu.be/Ghu6Od2nCuA?t=2370s) · [40:10 什么时候找人](https://youtu.be/Ghu6Od2nCuA?t=2410s) · [42:22 并行不等于加速放行](https://youtu.be/Ghu6Od2nCuA?t=2542s) · [45:09 员工试用版](https://youtu.be/Ghu6Od2nCuA?t=2709s) · [51:03 个人应用征集需求](https://youtu.be/Ghu6Od2nCuA?t=3063s) · [55:59 谁执行、谁评分](https://youtu.be/Ghu6Od2nCuA?t=3359s) · [1:08:37 删掉旧指令](https://youtu.be/Ghu6Od2nCuA?t=4117s) · [1:19:41 面试怎么变](https://youtu.be/Ghu6Od2nCuA?t=4781s) · [1:29:25 发布前请使用方测试](https://youtu.be/Ghu6Od2nCuA?t=5365s) · [1:41:04 把感受变成测试](https://youtu.be/Ghu6Od2nCuA?t=6064s) · [1:53:44 把重复意见变成检查](https://youtu.be/Ghu6Od2nCuA?t=6824s) · [2:03:41 工具与人的分工](https://youtu.be/Ghu6Od2nCuA?t=7421s) · [2:09:29 记错的红按钮](https://youtu.be/Ghu6Od2nCuA?t=7769s) · [2:14:11 边服务边迁移](https://youtu.be/Ghu6Od2nCuA?t=8051s) · [2:26:15 没有问题可解了吗](https://youtu.be/Ghu6Od2nCuA?t=8775s) · [2:30:09 个人软件](https://youtu.be/Ghu6Od2nCuA?t=9009s)
 <!-- /section:youtube -->
 
 <!-- section:friday -->
