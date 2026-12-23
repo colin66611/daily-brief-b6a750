@@ -126,7 +126,7 @@
 
 <header>
   <h1>晨间简报</h1>
-  <p class="sub">更新：2026-12-23 · 晨间精选 7 条（每日内参 4 条、YouTube 策展 3 期，均为 12 月 22 日原刊）· 另附周五精读 1 篇（12 月 18 日）· as_of 06:55（北京时间）</p>
+  <p class="sub">更新：2026-12-23 · 每日内参 6 条（12 月 23 日）· YouTube 策展 3 期（12 月 22 日）· 周五精读 1 篇（12 月 18 日）· as_of 08:46（北京时间）</p>
 
   <section class="ai-brief">
     <h2>给 AI 的指令（把本页链接发给 AI，或直接说「开始」）</h2>
@@ -152,35 +152,48 @@
 
 <nav aria-label="栏目"><a href="#news">每日内参</a> · <a href="#youtube">YouTube 策展</a> · <a href="#friday">周五精读</a></nav>
 <!-- section:news -->
-<section id="news" class="item"><h2>每日内参｜2026 年 12 月 22 日原刊</h2></section>
+<section id="news" class="item"><h2>每日内参｜2026 年 12 月 23 日原刊</h2></section>
 <h2>【今日要点】</h2>
-<section class="item"><span class="num">1</span><h3>约 70 个 AI 助手写引擎，98% 的通过率还没回答什么？</h3>
-<p class="meta">方向 · 软件交付与验收　日期 · 2026-12-21 · OpenAI 官方案例</p>
-<p class="src">来源　<a href="https://openai.com/zh-Hans-CN/index/voyager/">OpenAI 中文公告</a> · <a href="https://raw.githubusercontent.com/openai/jillclimb/main/README.md">项目说明</a> · <a href="https://www.ithome.com/1/045/391.htm">IT之家报道</a></p>
-<div class="block"><span class="tag">事实</span><p>OpenAI 的助手会写程序调用工具。旧引擎没法随时保存进度，系统维护时若清掉正在等结果的程序，助手可能得重写一遍。为让程序能从暂停处接着跑，一名工程师定下初版设计、挑选测试、限定可用的编程工具，再由约 70 个助手分工实现。官方进度图估计，到第 45.5 小时，所跟踪的 99,162 项语言规范测试约有 98% 通过。</p></div>
-<div class="block"><span class="tag">观点 / 未核实</span><p>这些测试检查程序是否按语言规则运行，不能单凭总分判断恢复后会不会重复提交。图中最终的 100% 包括多个模型的后续工作，项目仍标为实验品。</p></div>
-<div class="block why"><span class="tag">为什么值得关注</span><p>可以把换引擎的初衷单独写成一道放行题：提交一张测试工单，在等回执时保存进度并重启。恢复后既要拿到原单号，又要确认后台只有一张单。只看助手屏幕上的「已提交」会漏掉第二个条件。</p></div>
+<section class="item"><span class="num">1</span><h3>竞对实操｜小鹏在广州开放叫车，为什么测试能空着驾驶座，载客却要配安全员？</h3>
+<p class="src">2026-12-22 · <a href="https://www.xiaopeng.com/news/company_news/5633.html">小鹏汽车｜广州示范运营公告</a> · 企业一手披露</p>
+<div class="block"><span class="tag">事实。</span><p> 小鹏把自动驾驶出租车的服务对象从员工和受邀用户扩大到公众。广州运营区内的乘客现在能自己下单。但小鹏拿到的是两种不同的许可：8 月拿到的远程测试资质允许在指定道路上测试时主驾不坐安全员；10 月拿到的示范运营资质允许接载乘客，条件却是主驾配备安全员。12 月 22 日开放的是后一种服务。</p></div>
+<div class="block"><span class="tag">证据边界。</span><p> 小鹏说，从 7 月起已完成上万单内测。这个数既不是无人载客订单数，也没交代其中多少次需要人接管。公司说量产车的辅助驾驶和出租车共用模型、数据及车端算力方面的积累，没披露两个版本共用哪些测试结果。</p></div>
+<div class="block why"><span class="tag">最值得记。</span><p> 一份测试报告能支持哪种放行，要看安全员承担了什么责任。比如要判断这上万单能不能支持撤掉安全员，最有用的是把订单按道路范围和安全员配置拆开，单列每组行驶里程、接管次数和触发原因。否则连哪组数据对应拟开放的服务都说不清。</p></div>
 </section>
-<section class="item"><span class="num">2</span><h3>英伟达拟收购 Hugging Face，欧盟成员国没反对的是谁来审</h3>
-<p class="meta">方向 · 并购与平台竞争　日期 · 2026-12-21 · 欧盟委员会</p>
-<p class="src">来源　<a href="https://www.ithome.com/1/045/365.htm">IT之家中文报道</a> · <a href="https://ec.europa.eu/commission/presscorner/api/files/document/print/en/mex_26_2893/MEX_26_2893_EN.pdf">欧委会并购公报</a> · <a href="https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2884/IP_26_2884_EN.pdf">欧委会丰田案决定说明</a></p>
-<div class="block"><span class="tag">事实</span><p>芯片供应商英伟达拟收购模型分享平台 Hugging Face。交易没达到欧盟通常的申报门槛，但德国、爱尔兰和意大利都有权审查。英伟达申请交由欧委会统一审查，有管辖权的成员国在 15 个工作日内没有反对移交。欧委会宣布接手，公告时仍在等正式申报，获批前不得交割。</p></div>
-<div class="block"><span class="tag">观点 / 未核实</span><p>同日，欧委会无条件批准丰田与戴姆勒卡车、沃尔沃共同控制重型车燃料电池企业 cellcentric。那份决定解释了为什么仍有足够竞争，包括还有多项独立研发计划。英伟达案的公报没有给出这类判断。</p></div>
-<div class="block why"><span class="tag">为什么值得关注</span><p>判断芯片厂商控制分发平台后会不会偏向自家硬件，要看审查结论如何处理竞争问题。成员国同意由谁审，不能当成认可平台会保持中立。</p></div>
+<section class="item"><span class="num">2</span><h3>京东决定注资追觅，为什么还要把海外仓和当地服务一起带进来？</h3>
+<p class="src">2026-12-22 · <a href="https://www.ithome.com/1/045/808.htm">京东声明全文（IT之家转载）</a> · <a href="https://www.caixin.com/2026-12-22/102517965.html">财新｜包云红报道</a> · <a href="https://www.ithome.com/1/045/926.htm">IT之家｜追觅创始人回应</a></p>
+<div class="block"><span class="tag">事实。</span><p> 扫地机器人厂商追觅遭遇资金压力，京东称数千家供应商还有货款待收。京东宣布决定注资，同时提出用自己的海外仓、跨境配送和本地服务帮追觅维持经营。追觅创始人俞浩当晚把恢复生产、稳住团队列为当务之急。</p></div>
+<div class="block"><span class="tag">京东的理由。</span><p> 京东在声明中援引第三方数据称，追觅的海外收入占总营收近八成，统计期未披露。京东认为，这和自己的海外布局契合。对追觅，复产之后还得把货送到海外买家手里；对京东，如果能承接这些订单，就能为自己的海外仓配网络增加业务。声明没披露具体承接多少订单，也没公布入股比例、资金到账日期或清偿货款安排。</p></div>
+<div class="block why"><span class="tag">最值得记。</span><p> 对供应商来说，旧账什么时候能收回、新订单还值不值得接，是两笔不同的账。京东的仓配能帮新货送到买家手里，却不能说明新订单回款会拿来还旧账。要判断复产能否持续，供应商是否愿意恢复赊销，比注资消息本身更有说服力。</p></div>
 </section>
-<section class="item"><span class="num">3</span><h3>四个助手一起做题，为什么单独练得更好反而拖累协作？</h3>
-<p class="meta">方向 · 多助手协作与选稿　日期 · 2026-12-17 · Hugging Face 研究团队</p>
-<p class="src">来源　<a href="https://raw.githubusercontent.com/huggingface/blog/main/smolswarm.md">Hugging Face 研究团队：SmolSwarm 实验全文</a></p>
-<div class="block"><span class="tag">事实</span><p>研究者让四个助手共用留言板，分别交卷，用 400 道未参与训练的竞赛数学题测平均正确率。只改指令，要求尽早贴思路、换方法核对、见到具体错误才改口，四人平均正确率提高了 12.6 个百分点。另做训练对照时，只学优秀独立解法，单做正确率从 50.5% 升至 54.2%，组队平均正确率却从 69.8% 降至 60.6%。</p></div>
-<div class="block"><span class="tag">观点 / 未核实</span><p>独立训练后，全队无人发言的队伍占比从 11% 升至 57.6%，可能是助手更习惯各做各的。另一组用筛选过的协作记录训练，组队平均正确率达到 76%。这个数字既不是投票结果，也不是从四份里挑一份的命中率。</p></div>
-<div class="block why"><span class="tag">为什么值得关注</span><p>先保存四份初稿，再比较讨论后有几题从全错变成有人答对，又有几题把原本的正确答案改没了。最后只看还有正确答案的题，数选稿人挑对几题。这样能分清问题出在讨论还是选稿。</p></div>
+<section class="item"><span class="num">3</span><h3>吉利中国星不再开发纯燃油新车，却仍在争取只想加油的车主</h3>
+<p class="src">2026-12-21 · <a href="https://auto.gasgoo.com/news/202612/21I70481778C109.shtml">盖世汽车｜吉利中国星的混动路线</a> · ⚠️ 行业媒体分析，转述发布会发言</p>
+<div class="block"><span class="tag">报道说了什么。</span><p> 吉利汽车集团 CEO 淦家阅在星越 L PLUS 上市活动上宣布，中国星系列全新产品改用不需要插电的油电混动系统，不再另做纯燃油版。范围限于这个系列的新项目，在售的纯燃油车继续供应。12 月 21 日是分析稿刊发日。</p></div>
+<div class="block"><span class="tag">为什么这么选。</span><p> 报道援引乘联分会数据：今年 10 月，国内纯燃油乘用车零售量比去年同月少了 51%，普通油电混动车却多了 28%。对没有固定充电位的买家，混动车仍然只需加油。吉利让一台电机负责启动和发电、另一台负责驱动车轮，发动机不必时刻跟着车速变化，可以更多地在高效区间工作。</p></div>
+<div class="block"><span class="tag">进展与边界。</span><p> 据报道，吉利 4 月发布这套混动系统，11 月第 10 万辆搭载该系统的整车下线。下线数是生产进度，不是消费者买走的数量。两个品类原先的销量基数不同，单月增速也不能证明混动能补上纯燃油车减少的销量。</p></div>
+<div class="block why"><span class="tag">最值得记。</span><p> 少开发一个动力版本，不代表整车测试变简单。比如上坡再加速，同一脚油门，在电池电量充足和偏低时，发动机介入的时机可能不同。把这两种状态放在同一路段对照，就能检查动力切换在两种情况下是否都平顺。这是从架构推导的验收例子，并非吉利公布了测试结果。</p></div>
 </section>
-<section class="item"><span class="num">4</span><h3>YC 合伙人：助手替人挑软件后，谁还得说服客户付钱？</h3>
-<p class="meta">方向 · 创业与产品分发　日期 · 2026-12-21 · Latent Space 访谈</p>
-<p class="src">来源　<a href="https://www.latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/">Latent Space 节目页与完整自动逐字稿</a> · <a href="https://youtu.be/Jb9useQG_TE?t=734s">12:14 自建工具</a><span class="bad">（链接未验证）</span> · <a href="https://youtu.be/Jb9useQG_TE?t=2056s">34:16 每多服务一人的成本</a><span class="bad">（链接未验证）</span> · <a href="https://youtu.be/Jb9useQG_TE?t=3298s">54:58 助手替人选产品</a><span class="bad">（链接未验证）</span> · <a href="https://youtu.be/Jb9useQG_TE?t=3694s">1:01:34 硬科技投资</a><span class="bad">（链接未验证）</span></p>
-<div class="block"><span class="tag">事实</span><p>创业加速器 YC 合伙人 Jared Friedman 解释，团队用 AI 做销售跟进工具、简化重复的法务手续，再看每批创业公司里有多少真正靠它办成事。创始人也能更快试出第一版，但每多服务一个人都可能多付算力费，企业买家仍想跟人谈。另一方面，助手建网站时会自己挑数据库，容易自动开通的 Supabase 就有机会先被选中。</p></div>
-<div class="block"><span class="tag">观点 / 未核实</span><p>他认为，软件容易复制不代表客户会换服务。即使 AI 加速科研，选问题、筹资、招募试验参与者仍需要人。这是他的创业观察，不是行业统计。</p></div>
-<div class="block why"><span class="tag">为什么值得关注</span><p>让助手做一次不指定品牌的任务，记录首选、能否开通、何时需要授权，再看试用者有没有付费。产品没被选中、无法开始使用和没人愿意买，需要解决的是三件不同的事。</p></div>
+<h2>【英文补充】</h2>
+<section class="item"><span class="num">4</span><h3>Anthropic 的研发助手能接手多少活，又有多少能自己放行？</h3>
+<p class="src">2026-12-21 · <a href="https://www.anthropic.com/research/ai-changing-ai-research">Anthropic｜AI 如何改变 AI 研究，见图 5、图 8 和附录</a> · 企业内部观察研究</p>
+<div class="block"><span class="tag">研究怎么做。</span><p> Claude 的开发商 Anthropic 想知道，代码大多由 AI 写了，人还在哪一步介入。研究团队每周抽取约 200 名员工的工作记录，把反复出现的同类工作归在一起。比如「维护一套评测」是一类工作，「修好其中一道失效的题」是一次具体任务。他们在约 2,200 类 AI 研发工作中，分开追踪谁发起、助手能否接手、能否取得资料、是否了解背景、能否做对，以及谁有权放行。</p></div>
+<div class="block"><span class="tag">结果。</span><p> 到 10 月，助手通常获准动手做的工作占 96%，通常有权不经人批准就放行的只占 19%。这两个比例按员工投入时间加权，衡量的是工作类别，不是全部任务的通过率。研究者每类抽查五次已结束的任务，某一环节至少四次不用人补位，才把这一类算作助手通常具备该条件。比如优化芯片上的底层程序，助手能提出方案并测速，最后用不用仍由人定。</p></div>
+<div class="block why"><span class="tag">最值得记。</span><p> 如果多个助手都显示「等人」，可以把过去五次停下来的原因分开记：是人补了一条背景，还是看完两套有证据的方案后决定发哪套？前者反复出现，补齐资料可能就能少打扰人；后者再加助手也不会多出一个有权签字的人。研究用 AI 从内部记录归类，漏掉部分私下沟通，数字是估计值，不能据此给别的团队设放行指标。</p></div>
+</section>
+<section class="item"><span class="num">5</span><h3>Arm 和 Anthropic 让 AI 调用仪器：谁准它发指令，谁能否决？</h3>
+<p class="src">2026-12-16 · 超窗补充 · <a href="https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard">Arm｜设备连接与工业机器人示范</a> · <a href="https://www.anthropic.com/news/model-hardware-standard-arm">Anthropic｜合作进度</a> · <a href="https://www.anthropic.com/news/model-hardware-standard-research-preview">8 月 27 日原始规范介绍</a></p>
+<div class="block"><span class="tag">双方做了什么。</span><p> 一台相机和一台机械臂来自不同厂家，AI 要同时用它们，过去往往得为这套组合单写连接程序。芯片设计公司 Arm 与 Anthropic、珍妮莉亚研究园区共同开发的模型硬件标准（MHS），让设备用统一格式说明自己能测什么、能调什么。这次 Arm 介绍了它贡献的连接机制：助手可以在网络上找到多台设备，设备所有者决定哪个助手可以申请哪些动作，设备自己执行安全限制。</p></div>
+<div class="block"><span class="tag">进到哪一步。</span><p> 这套机制可以直接跑在温度传感器的芯片上，读温度不必另接一台电脑中转。工业机械臂厂商优傲已演示让助手通过它编写机器人程序，原有的安全系统仍负责限制机器动作。集成到客户日常使用的软件还是计划。按双方公告，标准仍在研究预览，正在准备开源。</p></div>
+<div class="block why"><span class="tag">最值得记。</span><p> 挑一台能交给 AI 的测试电源，可以问两个不同的问题：只获准读电压的助手能否改变输出？即使助手获准调压，超过被测板允许的电压时，哪一层会独立拒绝？第二问尤其重要，因为电源自身能输出的最大电压，可能远高于被测板能承受的电压。这个例子是验收推演，公告没证明设备会自动识别每块板的耐压。</p></div>
+</section>
+<h2>【视频/播客推荐】</h2>
+<section class="item"><span class="num">6</span><h3>Lovable 联合创始人：让 100 个助手各做一版，谁来挑出最好的一版？</h3>
+<p class="src">2026-12-10 · 往期精选 · 约 36 分钟 · <a href="https://www.latent.space/p/lovable/">Latent Space × Syntax 节目页</a> · <a href="https://rss.beehiiv.com/podcasts/transcriptions/01a26195-7b62-7fe4-a5bd-c036bdddd958.vtt">官方逐字字幕</a> · <a href="https://www.youtube.com/watch?v=BSh9_j5MtOA">视频</a></p>
+<div class="block"><span class="tag">整期讲什么。</span><p> Lovable 让不写代码的人用对话搭应用。联合创始人兼技术负责人 Fabian Hedin 回忆，起初只能做网页样板，后来用户能做出应用了，却还得自己找地方运行、存数据、发邮件、收款。团队索性把这些服务接到一起。接着他介绍了「分叉」：把助手连同它正在用的电脑环境一起复制，让各个副本从同一起点尝试不同做法。主持人追问：把助手从 100 个加到 200 个，效果会跟着变好吗？</p></div>
+<div class="block"><span class="tag">两种任务，两种答案。</span><p> 一位工程师想重写负责生成网页预览的工具，Hedin 起初反对，一周后却看到了能跑的版本。这个任务可以拿同一批输入对照新旧输出，再量每次预览占多少内存。换成改新用户注册流程，所有版本都能运行，也不知道哪一版能让更多人付钱。团队允许用户在相互隔离的草稿间切换，设计师也会成批评看初稿；真正的商业效果还得让不同用户试用，再比付费表现。</p></div>
+<div class="block"><span class="tag">他最后的判断。</span><p> 团队早期为未来的助手架构投得太多。现在他更愿意先解决用户今天卡住的事。比如做生意还要注册公司、开户，这些事要与现实机构打交道，没法靠多写几版软件解决。那是他想继续做的方向，不是已经交付的服务。</p></div>
+<div class="block why"><span class="tag">最值得记。</span><p> 在派出多个助手前，先写一句「如果所有方案都过关，我靠什么选？」能测内存，就让各版跑同一组样本；要比付费，就把能跑的版本当候选，留给真实用户检验。100 个是他说明并行能力的例子，访谈没给出 100 个比 10 个更好的对照，也没说靠助手互投就能选出赢家。</p></div>
+<div class="block"><span class="tag">回查。</span><p> <a href="https://youtu.be/BSh9_j5MtOA?t=438s">07:18 从网页到收款</a> · <a href="https://youtu.be/BSh9_j5MtOA?t=665s">11:05 同题并行与验证</a> · <a href="https://youtu.be/BSh9_j5MtOA?t=1053s">17:33 独立草稿</a> · <a href="https://youtu.be/BSh9_j5MtOA?t=1833s">30:33 重写预览工具</a> · <a href="https://youtu.be/BSh9_j5MtOA?t=1989s">33:09 公司注册</a>。时间按官方字幕核对，YouTube 播放链接未验证。</p></div>
 </section>
 <!-- /section:news -->
 
