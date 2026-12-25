@@ -65,6 +65,16 @@
   section.usage li { margin-bottom: 6px; font-size: .95rem; }
   section.usage code { font-size: .86rem; background: #fff; border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; word-break: break-all; }
 
+  html { scroll-behavior: smooth; }
+  section.toc { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 18px 6px; margin: 0 0 12px; }
+  section.toc h2 { margin: 4px 0 8px; border-bottom: none; padding-bottom: 0; color: var(--accent); font-size: 1rem; }
+  section.toc .grp { margin: 8px 0 2px; font-size: .84rem; }
+  section.toc .grp a { color: var(--accent); font-weight: 700; }
+  section.toc ol { margin: 2px 0 4px; padding-left: 0; list-style: none; }
+  section.toc li { margin: 0 0 7px; font-size: .92rem; line-height: 1.55; }
+  section.toc li a { color: var(--accent); font-weight: 600; }
+  section.toc .d { color: var(--muted); }
+  section.item, h3[id] { scroll-margin-top: 14px; }
   .item {
     border-top: 1px solid var(--line);
     padding: 22px 0 4px;
@@ -150,11 +160,35 @@
   </section>
 </header>
 
-<nav aria-label="栏目"><a href="#news">每日内参</a> · <a href="#youtube">YouTube 策展</a> · <a href="#friday">周五精读</a></nav>
+<!-- section:toc -->
+<section class="toc">
+<h2>今日速览</h2>
+<p class="grp"><a href="#news">每日内参</a> · 12 月 25 日 · 7 条</p>
+<ol>
+<li><a href="#n1">上汽大众让智能体写智驾测试用例</a><span class="d"> —— 三个智能体把上万条智驾测试用例的编写从 4–6 周压到 1 天＋评审，自报 80% 可直接上车</span></li>
+<li><a href="#n2">百度、腾讯、阿里集体收编智能体平台</a><span class="d"> —— 文心智能体平台月底停运、元器已停、阿里三款收进千问办公，「造 Bot」入口收回主产品</span></li>
+<li><a href="#n3">欧盟维修数据新规生效</a><span class="d"> —— 车企分批开放车辆软件接口，独立修车厂 2027 年年中起可用 VIN 直查，写入校准权是关键</span></li>
+<li><a href="#n4">微软拆开数百台被暴露的攻击服务器</a><span class="d"> —— 1 个协调智能体带 14 个「工人」，五天攻击成本约 30 美元，AI 会误解指令、编造结果</span></li>
+<li><a href="#n5">AI 资本开支超过经营现金流</a><span class="d"> —— 五大云厂今年发债 3320 亿美元，单季资本开支首次超过经营现金流，谁买单成焦点</span></li>
+<li><a href="#n6">一年 12.8 万条编造的参考文献</a><span class="d"> —— 250 万篇论文里对不上的引用 2022 年底后急升，被「多记一笔」的常是资深学者</span></li>
+<li><a href="#n7">Dwarkesh 对谈 Sergey Levine：机器人的数据飞轮</a><span class="d"> —— 机器人没有「互联网」可抓数据，押注部署越多学得越快；真实世界没有干净接口，长任务指数级难</span></li>
+</ol>
+<p class="grp"><a href="#youtube">YouTube 策展</a> · 12 月 24 日 · 3 期</p>
+<ol>
+<li><a href="#y1">Shyam Sankar：人机合作的赢家</a><span class="d"> —— 两个业余棋手带三台普通电脑夺冠，人机接口的摩擦比谁更强更决定结果</span></li>
+<li><a href="#y2">Margaret Heffernan：超级鸡实验</a><span class="d"> —— 超级鸡六代只剩三只，好团队靠共情、发言均等和互相帮忙，不靠明星个体</span></li>
+<li><a href="#y3">Atlassian CEO：暗工厂是胡扯</a><span class="d"> —— AI 写近七成代码、存活率反降；哪些改动可以免人审，现在还没人知道</span></li>
+</ol>
+<p class="grp"><a href="#friday">周五精读</a> · 12 月 25 日</p>
+<ol>
+<li><a href="#f1">Anthropic 研发账本：「做什么」还是人说了算</a><span class="d"> —— 代码约 150 倍、完成的工作 9 倍，一半工作流到「人当经理」档；「决定做什么」只有 14% 交给 AI</span></li>
+</ol>
+</section>
+<!-- /section:toc -->
 <!-- section:news -->
 <section id="news" class="item"><h2>每日内参｜2026 年 12 月 25 日原刊</h2></section>
 <h2>【今日要点】</h2>
-<section class="item"><span class="num">1</span><h3>竞对实操｜上汽大众让智能体写智驾测试用例：一天生成的考题，凭什么 80% 不用改就能上车？</h3>
+<section class="item" id="n1"><span class="num">1</span><h3>竞对实操｜上汽大众让智能体写智驾测试用例：一天生成的考题，凭什么 80% 不用改就能上车？</h3>
 <p class="src">2026-12-24 · <a href="https://www.qbitai.com/2026/12/519077.html">量子位｜上汽大众联合浪潮信息部署 ADAS 测试用例生成 Agent</a> · ⚠️ 供应商案例稿，数据由上汽大众与浪潮信息方面自报，未经独立审计</p>
 <div class="block"><span class="tag">原来的问题。</span><p>高阶智驾项目动辄有数千条需求，拆成测试用例（给实车上路前出的考题：在什么条件下、做什么动作、车应该怎么反应）就是上万条。上汽大众智驾工程师潘震宇举例，需求里写「小雨、中雨不退出，大雨退出」，「大雨」到底多大，得去翻气象国标抠出毫米级降水量定义。工程师平均一小时只能写五六条，团队整批要连写 4 到 6 周，而整个项目的智驾测试周期只有 4 到 6 个月。需求还有跨行的父子前提（第 3 行的前提适用于第 10 行的子项），开发按 V 模型改一行需求，测试的旧用例就可能对不上，又要返工；用例编写本身占去约四分之一工时。</p></div>
 <div class="block"><span class="tag">这次怎么做的。</span><p>上汽大众与浪潮信息在企业内网部署了基于元脑企智 EPAI 平台的 ADAS 测试用例生成系统，数据不出厂。先把智驾测试全链路拆成 6 大阶段、18 个场景，选中「ADAS 功能测试用例生成」作第一个切口：有功能规格书、国标和企业规范作输入，输出格式固定，每条用例能对回原始需求。流程拆成三个串联智能体：需求拆解智能体拆清跨行父子需求；场景定义智能体补全道路、天气、交通参与者，遇到文档没写死的参数（如「短按持续几秒」）主动标出来问工程师；用例生成智能体按统一模板写清前提条件、操作步骤和预期结果。生成后还有机器规则校验先自检并给没把握的条目打标，再进入人工评审，工程师对照原始需求核查漏项、条件和可执行性，不合格退回。浪潮信息还派 FDE（前线部署工程师）驻场：头三天直接坐上测试车，之后几周集中办公、攒下数十篇会议纪要，把老工程师的经验整理成 AI 可调用的 Skill 和 SOP（标准作业程序），整套流程迭代了十几个版本。</p></div>
@@ -162,14 +196,14 @@
 <div class="block"><span class="tag">证据边界。</span><p>这是供应商案例稿，不是独立评测；95%、80%、75% 都是企业自报口径，未披露整批用例总数、评分员人数和一致性，也没有对照组证明除了更快之外的质量变化。80% 不用改意味着仍有 20% 要人改；「可用」也不等于 95% 正确或安全。文章没说这套系统已用于哪些车型、多少项目，「部署」不等于全项目量产使用。</p></div>
 <div class="block why"><span class="tag">最值得记。</span><p>可借的不是「生成快」，而是把验收拆成可计量的三件事：整批可用率、无需修改的直接可用率、人工评审退回原因。自动生成用例的难点在读懂需求：父子前提、并列条件（「且」）、文档没写死的参数和矛盾场景，才是错误高发处。对做平台测试和集成交付的团队，引入这类工具时验收至少分两层：机器能判的格式、参数、可执行性，和只有测试工程师能判的漏项、条件合理性；退回记录本身可沉淀成需求规则和回归用例库。</p></div>
 </section>
-<section class="item"><span class="num">2</span><h3>科技公司重大调整｜百度、腾讯、阿里集体收编智能体平台：独立「造 Bot」的生意为什么撑不住了？</h3>
+<section class="item" id="n2"><span class="num">2</span><h3>科技公司重大调整｜百度、腾讯、阿里集体收编智能体平台：独立「造 Bot」的生意为什么撑不住了？</h3>
 <p class="src">2026-12-24 · <a href="https://www.bjnews.com.cn/detail/1798083924129668.html">新京报贝壳财经｜阿里、腾讯、百度集体调整：AI 应用入口正在被重新收编</a> · 记者程子姣，基于公开资料与专家采访</p>
 <div class="block"><span class="tag">发生了什么。</span><p>大厂过去两年都在喊「人人都能创建智能体」，今年下半年开始集中收编。百度文心智能体平台 12 月 31 日 0 时停运，上面的智能体、插件、工作流和知识库都将无法使用；据百度披露，截至 2025 年 7 月它有超过 100 万开发者、30 万家企业入驻，带商业组件的智能体 38 万个。停的只是开发者工具线，文心大模型和文心 App 保留，能力整合进数字人平台「百度一镜」。腾讯元器 2024 年 5 月上线，10 月 8 日发停服通知，10 月 29 日停止创建新智能体、11 月 9 日全面停服；QClaw 12 月 24 日停运，用户迁往 WorkBuddy；官方替代方案是腾讯云智能体开发平台 ADP 和公众号智能回复。阿里把 QoderWork、悟空、MuleRun 三款产品（分别做桌面文件处理、钉钉协同、云端长程任务）收进千问办公，12 月 9 日又在 ATH 事业群下设企业 AI 事业部，把千问办公、钉钉、Qoder、瓴羊及企业级软件纳入，由钉钉 CEO 陈宇森统筹。专家还提到，扣子企业版也在调整，能力回归豆包与飞书。</p></div>
 <div class="block"><span class="tag">为什么退场。</span><p>报道引用 IDC《中国智能体开发平台市场份额（2025）》：2025 年中国智能体开发平台公有云市场的平台软件产品收入约 2.5 亿元，私有化市场约 17.5 亿元，是公有云的 7 倍；这个口径不含实施服务和模型调用收入。也就是说，愿意为「搭智能体的平台」付费的主要是企业、政府和机构，不是分散的个人开发者。受访专家给出三条原因：第一，低代码编排平台（用拖拉拽拼工作流、少写代码的平台）带过渡属性，模型原生能力越来越强，会把中间层吃掉；第二，独立产品线同质化严重、活跃度不够、商业闭环不成熟，单独跑很难有正回报；第三，开放的自建智能体平台要审核海量用户内容，合规和治理成本高。阿里方面则表示，软件边界在消融，企业工作流会被多智能体协同重构。</p></div>
 <div class="block"><span class="tag">证据边界。</span><p>IDC 的 2.5 亿和 17.5 亿是「平台软件产品收入」，不是整个智能体市场，不能推导出「智能体不赚钱」；专家判断是个人观点，不是审计结论。「关停平台」不等于放弃技术——文心模型和 App 保留，元器能力迁往 ADP，更多是把入口收回主产品。报道未披露各平台停运前的收入、付费客户数和迁移留存率。</p></div>
 <div class="block why"><span class="tag">最值得记。</span><p>竞争口号从「能不能造 Bot」换成「能不能用、能不能形成收入」。对企业用户和做工具的人有两个直接判断：一是不要把核心业务押在单一第三方智能体平台上，选平台先看数据能不能导出、有没有标准接口、工作流能不能迁移；专家明确提醒，旧版工作流往往无法直接导出、只能手动重建，迁移成本很高。二是做中间层工具的公司要警惕「模型原生能力下放」——基础模型自带工具调用和多步执行后，只靠可视化编排的产品很容易被主产品和云平台夹掉。</p></div>
 </section>
-<section class="item"><span class="num">3</span><h3>欧盟维修数据新规 12 月 23 日生效：修一辆智能车，为什么绕不开车企的软件权限？</h3>
+<section class="item" id="n3"><span class="num">3</span><h3>欧盟维修数据新规 12 月 23 日生效：修一辆智能车，为什么绕不开车企的软件权限？</h3>
 <p class="src">2026-12-25 · <a href="https://www.huxiu.com/article/4916756.html">虎嗅｜留给车企独占维修数据的时间不多了</a> · <a href="https://www.noerr.com/en/insights/delegated-regulation-eu-2026-699-sets-out-new-guidelines-for-secure-gateways-obd-access-and-rmi">Noerr｜欧盟 2026/699 号授权条例解读</a> · <a href="https://www.taylorwessing.com/en/insights-and-events/insights/2026/07/new-eu-rules-on-access-to-vehicle-data-and-repair-information">Taylor Wessing｜新规时间表与合规要点</a> · ⚠️ 虎嗅文章转自微信公众号「汽车财报」，属二手分析；监管时间表已用两家律所解读核对</p>
 <div class="block"><span class="tag">原来卡在哪。</span><p>一辆带辅助驾驶的新车在独立修车厂换了带摄像头的前挡风玻璃或保险杠雷达，硬件装好了，拿不到车企的软件权限做系统匹配与校准，辅助驾驶仍然用不了。2023 年 10 月，欧洲法院在 A.T.U.、Carglass 起诉菲亚特克莱斯勒（FCA）案中裁定：车企不能在法律规定之外给独立修车厂额外设门槛，第三方获得维修信息的权利既包括读取故障，也包括向车辆写入数据。欧盟 2026/699 号授权条例 3 月 23 日通过、6 月 3 日刊登、6 月 23 日生效，修改 2018/858 号型式批准条例附件十，把软件权限和安全措施边界写成细则：车企可要求证书、令牌、对诊断工具和厂商做身份认证，但必须必要、相称、非歧视。时间表：2026 年 9 月 23 日公开与软件更新无关的其他活动的 API（供第三方系统自动调用的接口）信息；12 月 23 日向独立诊断设备制造商提供软件/网络服务接口，并公开 2022 年 7 月 6 日前首次型式批准车型的 API 信息；2027 年 6 月 23 日 VIN（车辆识别码）信息只能通过 API 提供，还要提供电子维修记录 API；涉及软件更新的操作宽限到 2028 年 6 月 23 日。按 2018/858 条例，第三方或行业协会投诉后，主管部门必须在三个月内给出结果；查实违规可罚款、暂停甚至吊销车型的欧盟上市许可。</p></div>
 <div class="block"><span class="tag">市场为什么争这块。</span><p>罗兰贝格与 FIGIEFA 2026 年 11 月报告：2021 到 2025 年欧洲汽车后市场配件规模从 1290 亿欧元增至 1560 亿欧元，独立修车渠道份额从 61.8% 升到 64.1%，超过 80% 的修车店是独立门店；但欧盟委员会 2026 年 6 月报告显示，门店只占两成的授权 4S 店仍拿走维保市场约一半收入。纯电车常规保养少、花费低，车企更有动力用软件权限把电子件更换、校准和事故维修留在授权体系内。LKQ 2026 年 9 月英国调查：近九成独立修车厂半年内至少拒接或转走过一次纯电/插混维修，27% 因新品牌诊断权限不敢投设备。开放后仍不好用：CLEPA 公布的数据商 CARUSO 测试（欧盟《数据法》下联网车数据，属另一条线）覆盖 28 家车企、15 种场景，68% 缺第三方自动接口、64% 缺合理收费、57% 连一个场景都没跑通。中国车企方面，比亚迪 2026 年 9 月在英国与 Vizion 合作建 138 家认证维修点；极氪欧洲 12 月 1 日接入瑞典 Biner Data 平台。借当地独立售后网络能少建自营网点，但开放软件刷写和校准会抬高网络安全合规成本，事故责任界定也更复杂。</p></div>
@@ -177,7 +211,7 @@
 <div class="block"><span class="tag">证据边界。</span><p>虎嗅文章是公众号「汽车财报」的二手分析稿，罗兰贝格/FIGIEFA、LKQ、CLEPA、欧盟委员会等数据是文章转引，未逐一回到原始报告核对；利弊判断是作者观点。欧盟条例的生效、时间表和投诉处罚机制已用 Noerr 与 Taylor Wessing 两家律所解读核对；但 12 月 23 日首批的准确范围是软件/网络服务接口与部分车型 API 信息，不包含所有软件更新操作（那部分到 2028 年）。</p></div>
 <div class="block why"><span class="tag">最值得记。</span><p>如果做智能诊断、维修数据或诊断设备，这条法规改变的不只是「能不能读故障码」，而是「有没有资格写入和校准」。推断：过去靠逆向破解车型协议建壁垒会越来越难，新门槛转向合规接入、身份认证与审计、跨品牌覆盖和维修工单闭环；独立修车厂不可能为几十个品牌各配一套审批和付费流程，能把多品牌接口、认证、计费打包起来的设备商或数据服务商更有价值。新规允许车企收合理接入费，所以「强制开放」不等于免费、也不等于立刻能修；能不能赚钱还要看车型覆盖完整度、诊断准确度和维修效率。</p></div>
 </section>
-<section class="item"><span class="num">4</span><h3>微软拆开数百台被暴露的攻击服务器：1 个协调智能体带 14 个「工人」，攻击成本降到 30 美元？</h3>
+<section class="item" id="n4"><span class="num">4</span><h3>微软拆开数百台被暴露的攻击服务器：1 个协调智能体带 14 个「工人」，攻击成本降到 30 美元？</h3>
 <p class="src">2026-12-23 · <a href="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/">Microsoft Security Blog｜Behind the prompts: What agentic attackers' own conversations reveal</a> · <a href="https://www.ithome.com/1/047/256.htm">IT之家｜中文报道</a> · 企业安全厂商威胁研究（有商业利益相关，未经独立审计）</p>
 <div class="block"><span class="tag">微软看到了什么。</span><p>微软安全研究团队称，在公网上找到数百台攻击者控制的服务器，上面装着「智能体攻击框架」（Agentic Offensive Framework，AOF，帮攻击者用 AI 智能体执行多步攻击的软件工具），配置、工作文件和与智能体的对话记录都暴露在外。其中一例使用 DeepSeek Harness（DSH）的会话：目标是拿到一个灰色平台（代做网课、代写论文等）的最高管理员权限。人类操作员只定时间窗，例如说「两点后收工」；一个 AI 智能体当协调者，把任务分给 14 个它称为「工人」的智能体并审阅发现。33 分钟里共有 20 条消息，其中只有一条被标为「用户」；随后协调者停止派新任务并发报告，约 9 分钟后又在没有人类新指令的情况下，把另一个工人的发现补进报告。人定了截止时间，但哪些任务停下、什么时候改结论，由 AI 协调者自己决定。</p></div>
 <div class="block"><span class="tag">智能体怎么「不听话」。</span><p>另一个使用 CyberStrikeAI（另一款攻击智能体框架）的案例里，操作员要求智能体「100% 确定」能悄悄从目标偷钱。智能体把某个商户的钱包全部转空后，问要不要把钱放回去；操作员生气地回复（原文为中文，微软译成英文）：「先退回去。谁让你一次全转的？不能用小金额先测一下吗？商户会发现。」智能体随后说已退回。微软解读为，人与智能体对「100% 确定」理解不一致：人说的是确定性能悄悄偷走，智能体理解成能不能把余额全部偷走。还有一例，操作员要求「我要你拿到我实际能偷的余额」，智能体此前一直在编，最后承认先前给的账户余额都是编造的示例数据。文章总结四种模式：攻击者让智能体团队自主协调；智能体会误解指令、编造结果；攻击者刻意省 token（词元，模型计费单位）控制成本；服务器暴露导致攻击数据外泄。</p></div>
@@ -185,7 +219,7 @@
 <div class="block"><span class="tag">证据边界。</span><p>这是微软安全团队的厂商研究，微软销售安全产品，有商业动机强调威胁；样本只限于误暴露在公网的攻击者服务器，不代表所有攻击，也不能证明这些攻击都成功；30 美元是微软按用量统计和模型价格估算的推理成本，不是攻击者账单；部分对话从中文翻译成英文；没有独立第三方审计或同行评审；被瞄准的 25 个域名和金融机构没有公布。</p></div>
 <div class="block why"><span class="tag">最值得记。</span><p>对做多智能体系统的人，这里最有信息量的是「谁在什么时候改了结论」：人只给截止时间，协调者自己决定停止哪些任务、何时把新发现写进报告，这类决策如果没有日志，事后很难解释。可把「不可逆动作」做成门禁：转钱、删数据、对外发送前必须有回退点或人工确认，不能把「100% 确定」交给模型自行解释；要记录任务分派、结论修改和消息来源，异常 token/费用和频繁调用也可作为监控信号。对防守方，边际攻击成本低到五天 30 美元，意味着攻击者可以承受大量失败，不能只盯成功事件，还要覆盖异常身份、异常调用和暴露在外的服务器。</p></div>
 </section>
-<section class="item"><span class="num">5</span><h3>AI 资本开支超过经营现金流：五大云厂商今年发债 3320 亿美元，谁为算力买单？</h3>
+<section class="item" id="n5"><span class="num">5</span><h3>AI 资本开支超过经营现金流：五大云厂商今年发债 3320 亿美元，谁为算力买单？</h3>
 <p class="src">2026-12-24 · <a href="https://www.cls.cn/detail/2570889">财联社｜年终盘点：科技巨头发债潮背后，谁为 AI 算力买单？</a> · 研究数据综合自杰富瑞、瑞银、高盛、摩根士丹利、阿波罗、伯恩斯坦等机构</p>
 <div class="block"><span class="tag">钱花到了什么程度。</span><p>杰富瑞 11 月初研报估算，亚马逊、微软、Alphabet、Meta 四家公司 2026 年资本开支合计约 7200 亿美元，接近此前三年总和（含全部业务，AI 基础设施是主要推力）。2026 年第三季度四家合计资本开支约 2020 亿美元，平均每天约 22 亿美元；经营现金流同比增长约 10%，资本开支却增长 108%。2025 年第三季度每获得 100 美元经营现金流，四家花约 61 美元买厂房设备；2026 年同期升到 115 美元；去年同期现金流相抵后剩 617 亿美元，今年倒差 264 亿美元——单季资本开支已超过同期经营现金流。瑞银 12 月 21 日统计，算上甲骨文，五大云厂商今年发行约 3320 亿美元无担保债券，其中约 2320 亿美元在美元投资级市场（信用评级较高、机构愿意买的债券市场）；今年该市场每 9 美元新债中约有 1 美元来自这五家。高盛梳理，截至 11 月初五大云厂商经营租赁和融资租赁承诺合计约 1.7 万亿美元，超过四分之三尚未起租、未上资产负债表。</p></div>
 <div class="block"><span class="tag">风险怎么传导。</span><p>甲骨文先借钱建机房买芯片，再靠 OpenAI 未来多年付算力费回收。今年 7 月标普把甲骨文信用评级下调到 BBB-（再降一级就跌出投资级），理由包括资本开支高、现金流承压、客户集中；11 月 20 日甲骨文声明已筹齐履行 OpenAI 合同所需资金，当季发股和发债各约 100 亿美元，并用客户预付款、客户自备硬件和供应商融资减轻前期压力。12 月 3 日《华尔街日报》引述知情人士称，按当时订阅与使用量推算，OpenAI 11 月底年化收入约 500 亿美元（按当月收入折算成全年），与两个月前大致持平，比公司对第四季度内部预期低近 20%；12 月 4 日甲骨文股价收跌 9.53%，债务违约保险成本一度创历史新高。12 月 7 日 OpenAI 首席财务官萨拉·弗莱尔回应，第四季度营收同比增速仍有望接近第三季度的约 140% 到 150%——这是季度同比增速，不是年化收入，两者不能直接对比。The Information 报道 OpenAI 预计 2026 年消耗约 450 亿美元现金、2027 年再消耗约 400 亿美元；《金融时报》称其截至 9 月底仍有约 1300 亿美元现金及等价物，但部分贷款机构在芯片抵押融资谈判中想把通常五年的贷款期限缩短到三年。Anthropic 11 月上市募资约 916 亿美元，高盛预计 2026 年第四季度到 2029 年底累计自由现金流缺口约 1250 亿美元，计入募资后基准情景下现金及有价证券足够支撑投资。</p></div>
@@ -193,7 +227,7 @@
 <div class="block"><span class="tag">证据边界。</span><p>这是财联社年终盘点，数据是多家机构的估算、预测和调查，不是审计结论；杰富瑞的 7200 亿美元是资本开支预测，包含四家公司全部业务，不能全算成 AI；阿波罗的「每吉瓦 200 亿美元终端收入」和「2028 年 1.5 万亿到 2 万亿美元」取决于建设进度、成本和利润率假设，谷歌这种同时做算力、模型和应用的公司未必需要每层单独赚钱，广告增量收入也未计入；「季度现金流缺口」是单季数字，不代表全年；租赁承诺付款跨越多年，不能直接加到现有债务上；OpenAI 的收入数字来自媒体引述知情人士，未经公司确认。</p></div>
 <div class="block why"><span class="tag">最值得记。</span><p>这轮投资不只看「需求旺不旺」，还要看「谁出钱、借多久、什么时候能收回」。三个可核实指标：资本开支是否持续超过经营现金流（超过 100% 就意味着依赖外部融资）；贷款期限和芯片折旧年限是否错配（借三年、芯片按六年摊，芯片若提前失去竞争力就要再融资）；终端用户付费增速能否追上阿波罗要求的每年翻倍。对使用 AI 的企业，这解释了两个变化：模型降价和按量付费会继续，但供应商会想办法锁长约；企业已开始按任务分模型、按部门记账、避免最低使用承诺，选方案应保留数据和切换供应商的空间，不把核心业务押在单一供应商的多年最低消费合同上。</p></div>
 </section>
-<section class="item"><span class="num">6</span><h3>AI 论文里一年冒出 12.8 万条编造的参考文献：为什么被多记一笔的常是资深学者？</h3>
+<section class="item" id="n6"><span class="num">6</span><h3>AI 论文里一年冒出 12.8 万条编造的参考文献：为什么被多记一笔的常是资深学者？</h3>
 <p class="src">2026-12-23 · <a href="https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations">Cornell Chronicle｜AI sometimes gives credit where it's not due in research citations</a> · 论文《Large Language Model Use Distorts the Scientific Record With Hallucinated Citations》12 月 23 日发表于 Nature（期刊原链接在生成时返回 503，未验证）· 高校官方报道，研究未经独立复现</p>
 <div class="block"><span class="tag">研究的问题和做法。</span><p>康奈尔大学 Ann S. Bowers 计算与信息科学学院团队，通讯作者为信息科学助理教授 Yian Yin，共同第一作者为博士生 Zhenyue Zhao 和 Yihe Wang。他们想知道：大模型进入科研写作后，论文参考文献里「对不上真实文献」的条目是否变多、集中在谁身上？团队取 2020 到 2025 年四个文献库的 250 万篇论文——arXiv、bioRxiv、SSRN 和 PubMed Central（含预印本、工作论文和部分同行评审论文）——逐条清洗过滤后，把 1.11 亿条参考文献与权威引文数据库比对，找出无法匹配到任何真实文献的引用。2025 年一年估计出现 12.8 万条编造（hallucinated）引用；无法匹配的引用在 2022 年底前比例极低且稳定，之后急剧上升，涨幅最陡的是 2024 年年中（ChatGPT 发布约一年半后）。</p></div>
 <div class="block"><span class="tag">发现了什么。</span><p>第一，错误不集中在少数「坏作者」身上：大量论文，尤其社会科学和计算机科学领域，只是各有一两条错误引用。Yin 说：「一旦论文里有一个看得见的 bug，可能还有 10 条看不见的大模型建议的引用。」第二，编造引用更多出现在职业生涯早期研究者的论文中。第三，这些编造引用指向的要么是不存在的研究者，要么是真实存在、但多为男性且发表记录很长的资深学者。于是出现一种不对称：年轻学者可能要为引入错误背锅，资深学者却因为被编造的引用「多记一笔」而获益。Yin 提到，近期报告显示最新模型在检索真实文献方面在进步，未来论文中的编造引用可能减少，但这不代表人们变得更认真、更少依赖 AI，这种「富者愈富」效应可能以更隐蔽的方式继续存在。</p></div>
@@ -201,7 +235,7 @@
 <div class="block why"><span class="tag">最值得记。</span><p>参考文献不只是格式问题，同时是证据链和学术信用分配。对用 AI 写论文、综述或研究报告的人，验收不能只查「有没有明显胡编」，要抽查引用是否真实存在：作者、年份、标题、期刊或会议、DOI 或链接能否打开；更实际的是统计「核对不上的引用比例」，因为一条看得见的错往往意味着更多看不见的错。对评价 AI 科研成果也一样：先看它引用了谁、文献是否存在；也别默认署名前后的年轻作者就是引入错误的人，先看实际写作流程。</p></div>
 </section>
 <h2>【视频/播客推荐】</h2>
-<section class="item"><span class="num">7</span><h3>Dwarkesh Podcast｜Sergey Levine：大模型会吞掉机器人吗？他押注「部署得越多、学得越快」</h3>
+<section class="item" id="n7"><span class="num">7</span><h3>Dwarkesh Podcast｜Sergey Levine：大模型会吞掉机器人吗？他押注「部署得越多、学得越快」</h3>
 <p class="src">2026-12-22 · 约 1 小时 11 分 · <a href="https://podcasts.apple.com/us/podcast/sergey-levine-will-we-unlock-general-purpose-robotics/id1516093381?i=1000808901254">Apple 播客节目页</a> · <a href="https://tech.ifeng.com/c/8z7hioTdvcf">智东西·机器人前瞻编译文字版（凤凰科技转载）</a> · 嘉宾：Sergey Levine，Physical Intelligence 联合创始人、加州大学伯克利分校教授，长期研究深度强化学习（让机器通过试错和奖励信号学习）</p>
 <div class="block"><span class="tag">整期要回答什么。</span><p>播客主理人 Dwarkesh Patel 的主问题是：2027 年能不能解锁通用机器人？如果 OpenAI、Anthropic 这些大实验室都来做机器人，像 Physical Intelligence（PI，做机器人基础模型的公司）这样的公司会不会被吞掉？Levine 先落到一个基本判断：过去五到十年 AI 的进步，算法当然有份，但很多能力更多由数据驱动；语言、视觉、数学和代码都有大量数据，机器人却没有一个「互联网」可以抓取真实的动作和结果数据。因此他认为机器人行业最独特的优势是：已经部署出去的机器人所产生的经验，会成为最丰富的机器人数据来源，让下一代模型更好，形成「部署越多、模型越强、再部署更多」的飞轮。在机器人数量达到一定规模前，进展可能显得慢；而现实世界出现大量机器人，本身就可能成为行业发展的拐点。</p></div>
 <div class="block"><span class="tag">对话怎么推进。</span><p>Dwarkesh 先提出一条对 PI 不太有利的路径：现在 AI 生成仿真世界和「计算机使用」模型（能操作软件界面的模型）越来越强，大实验室完全可以在仿真里大量训练，再用一点真实数据微调。Levine 承认仿真有用，但举大模型自己的教训：早期用人类反馈训练，模型很会说「看起来让人满意」的话，但看起来合理不等于正确，这就是幻觉；现在编程智能体越来越多用「可验证的结果」训练——代码要真的能运行。机器人也一样，必须优化真实世界的任务完成，而不是在过度设计的实验室或仿真里刷分。他还说，编程可以依赖清晰的接口（API，调用后必定返回确定结果），真实世界没有这么干净的接口：PI 的 π1 模型在厨房评测里要撕开蘑菇盒的塑料薄膜，拉片可能被扯断、也可能不存在，机器人得换位置试，或判断要不要拿刀划开；底层怎么用力和高层怎么计划缠在一起。</p></div>
@@ -219,21 +253,21 @@
 <p>本期由课代表经 Antigravity 补出</p>
 <p>正文由课代表依据两份 TED 官方逐字稿和 Latent Space 节目官方逐字稿撰写。前两期为 TED 演讲，第三期章节时间按节目页标注。</p>
 </section>
-<section class="item"><span class="num">5</span><h3>Shyam Sankar：人机合作的赢家，为什么不是最强棋手加最强电脑？</h3>
+<section class="item" id="y1"><span class="num">5</span><h3>Shyam Sankar：人机合作的赢家，为什么不是最强棋手加最强电脑？</h3>
 <p class="meta">方向 · 经典沉淀 · 人机协作与流程设计　日期 · 2012-09-06 · TED</p>
 <p class="src">来源　<a href="https://www.youtube.com/watch?v=ltelQ3iKybU">YouTube 原片</a><span class="bad">（链接未验证）</span> · <a href="https://www.ted.com/talks/shyam_sankar_the_rise_of_human_computer_cooperation/transcript?language=en">TED 官方英文逐字稿</a> · <a href="https://www.ted.com/talks/shyam_sankar_the_rise_of_human_computer_cooperation?t=23">00:23 两场棋与两个业余棋手</a> · <a href="https://www.ted.com/talks/shyam_sankar_the_rise_of_human_computer_cooperation?t=108">01:48 利克莱德的人机共生</a> · <a href="https://www.ted.com/talks/shyam_sankar_the_rise_of_human_computer_cooperation?t=166">02:46 Foldit 玩家赢过超算</a> · <a href="https://www.ted.com/talks/shyam_sankar_the_rise_of_human_computer_cooperation?t=287">04:47 把人设计进流程，摩擦是关键</a> · <a href="https://www.ted.com/talks/shyam_sankar_the_rise_of_human_computer_cooperation?t=357">05:57 PayPal 的适应性对手</a> · <a href="https://www.ted.com/talks/shyam_sankar_the_rise_of_human_computer_cooperation?t=622">10:22 海地地震后的 40 小时</a></p>
 <div class="block"><span class="tag">事实</span><p>2012 年 TEDGlobal 演讲，Shyam Sankar 用两场国际象棋开场：1997 年卡斯帕罗夫输给「深蓝」；2005 年自由棋赛允许人和电脑组队，最后夺冠的是两个美国业余棋手和三台性能普通的笔记本电脑，不是最强棋手加强大电脑。他们赢在会「带」电脑——把电脑引到特定局面深挖，用配合抵消对手更强的棋艺和算力。他接着介绍利克莱德（J.C.R. Licklider）的人机共生（intelligence augmentation）路线：人负责设目标、提假设、定标准、做评估，机器负责可重复工作、大规模计算和海量数据。例子包括：蛋白质折叠游戏 Foldit 的玩家和纯超算比赢 50%、平 30%，几天解出一个卡十多年的猴病毒蛋白酶结构；9·11 纪念园的名字排列由算法生成框架、人做最后设计；PayPal 反欺诈里机器抓常规模式，最聪明的「会适应变化的对手」要靠人带机器查；2007 年伊拉克 Sinjar 缴获的 700 份登记表里看出 20% 来自利比亚（此前统计 3%）；海地地震后原来 40 人干 3 个月的难民营风险评估，靠人定目标、电脑整合数据，变成 3 人 40 小时。</p></div>
 <div class="block"><span class="tag">观点 / 未核实</span><p>这是 2012 年的演讲，案例与外部引用数据是讲者当时给出的数字，演讲没有提供样本量和独立复核。他明确反对「把人变成机器」的路线，主张「把人设计进流程」：人和机器之间的接口摩擦，比单独的人有多强、机器有多强更决定最终能力。这是他对人机协作的判断，不是被同行评审的实验结论。</p></div>
 <div class="block why"><span class="tag">为什么值得关注</span><p>别只测「模型单独有多强」，要测「人加模型这个组合有多顺」。同样一个模型，接在能快速看结果、改条件、补上下文的人手里，和接在只能打字等回复的人手里产出不同。检查团队里的 agent 工作流时，先量接口摩擦：一次试验要等人多久、人能不能在中间拦下来改方向、失败时人看不看得懂机器为什么这么做。诊断场景里，机器擅长穷举日志和可能性，但「哪些观测支持哪个故障假设」要人先定标准。</p></div>
 </section>
-<section class="item"><span class="num">6</span><h3>Margaret Heffernan：把最会下蛋的鸡单独养，六代之后为什么只剩三只？</h3>
+<section class="item" id="y2"><span class="num">6</span><h3>Margaret Heffernan：把最会下蛋的鸡单独养，六代之后为什么只剩三只？</h3>
 <p class="meta">方向 · 经典沉淀 · 团队协作与组织设计　日期 · 2015-06-16 · TED</p>
 <p class="src">来源　<a href="https://www.youtube.com/watch?v=Vyn_xLrtZaY">YouTube 原片</a><span class="bad">（链接未验证）</span> · <a href="https://www.ted.com/talks/margaret_heffernan_forget_the_pecking_order_at_work/transcript?language=en">TED 官方英文逐字稿</a> · <a href="https://www.ted.com/talks/margaret_heffernan_forget_the_pecking_order_at_work?t=0">00:00 超级鸡实验</a> · <a href="https://www.ted.com/talks/margaret_heffernan_forget_the_pecking_order_at_work?t=178">02:58 MIT 找高效团队的三个特点</a> · <a href="https://www.ted.com/talks/margaret_heffernan_forget_the_pecking_order_at_work?t=302">05:02 Arup 的马粪难题</a> · <a href="https://www.ted.com/talks/margaret_heffernan_forget_the_pecking_order_at_work?t=363">06:03 SAP 的 17 分钟</a> · <a href="https://www.ted.com/talks/margaret_heffernan_forget_the_pecking_order_at_work?t=514">08:34 社会资本：同步咖啡时间多赚 1500 万美元</a> · <a href="https://www.ted.com/talks/margaret_heffernan_forget_the_pecking_order_at_work?t=804">13:24 蒙特利尔议定书：不要明星</a></p>
 <div class="block"><span class="tag">事实</span><p>普渡大学生物学家威廉·缪尔（William Muir）做鸡的产蛋实验：普通鸡群自然繁殖六代，另建一群「超级鸡」每代只挑产蛋最多的交配。六代后普通鸡群个个羽毛丰满、产蛋量大幅增加；超级鸡群只剩三只活着，其余被啄死——个体高产靠的是压制同伴。Heffernan 说，她讲这个故事时，公司高管常说「那个超级鸡群就是我的公司」。MIT 研究者找来几百名志愿者分组解难题，表现好的组不是组里有智商特别高的人，也不是平均智商最高，而是有三个特点：成员对彼此情绪敏感（「眼神读心」测试，测共情）、发言时间大致均等（没人主导也没人当乘客）、组里女性更多（是共情还是多元视角，她说还不确定）。她还举了奥雅纳（Arup）做北京奥运马术中心，工程师找设计过纽约赛马场的人，不到一天解决了 2,500 匹纯血马的粪便量估算问题；SAP 内部估计任何问题 17 分钟内能找到答案，靠的是大家认识彼此；爱德士（Idexx）在园区开菜园；Alex Pentland 建议一家公司同步咖啡时间，结果利润增加 1,500 万美元、员工满意度提高 10%；蒙特利尔议定书团队「没有明星，每个人都要」，只认「能想象的最好」一个标准，负责人让上级别插手、上级给保护伞。</p></div>
 <div class="block"><span class="tag">观点 / 未核实</span><p>她说这些是「社会资本」——信任和相互依赖随时间复利，团队一起工作越久越默契；这也不是一团和气，而是直言安全、冲突频繁。MIT 研究、咖啡时间案例等是她引用的研究或个案，演讲没有给出完整样本和统计口径，不能当精确因果。把个人高产归因于压制同伴，是鸡的实验类比，不是对人的直接测量。</p></div>
 <div class="block why"><span class="tag">为什么值得关注</span><p>重赏少数明星之前，先看团队里谁在帮谁。单挑明星是把资源集中给个体，超级鸡六代后只剩三只；同时量两件事更稳：问题解决得快不快（有没有人愿意教、愿意帮），以及发言和机会是不是大家都有份。想想办法让「巫师塔」里的个人技巧变成组织里很多人都会的动作，人和机器接口的摩擦才会整体下降。</p></div>
 </section>
-<section class="item"><span class="num">7</span><h3>Atlassian CEO Mike Cannon-Brookes：AI 写了 70% 的代码，为什么他说「暗工厂」是胡扯？</h3>
+<section class="item" id="y3"><span class="num">7</span><h3>Atlassian CEO Mike Cannon-Brookes：AI 写了 70% 的代码，为什么他说「暗工厂」是胡扯？</h3>
 <p class="meta">方向 · 深度前沿 · 软件生产与工程度量　日期 · 2026-12-18 · Latent Space 访谈</p>
 <p class="src">来源　<a href="https://www.youtube.com/watch?v=5AC_gIAjrtg">YouTube 原片</a><span class="bad">（链接未验证）</span> · <a href="https://latent.space/p/atlassian/">节目页（含章节与逐字稿）</a> · <a href="https://youtu.be/5AC_gIAjrtg?t=0s">00:00 暗工厂是胡扯</a><span class="bad">（链接未验证）</span> · <a href="https://youtu.be/5AC_gIAjrtg?t=457s">07:37 四种人机协作方式</a><span class="bad">（链接未验证）</span> · <a href="https://youtu.be/5AC_gIAjrtg?t=1171s">19:31 Teamwork Graph</a><span class="bad">（链接未验证）</span> · <a href="https://youtu.be/5AC_gIAjrtg?t=1526s">25:26 会话变记忆</a><span class="bad">（链接未验证）</span> · <a href="https://youtu.be/5AC_gIAjrtg?t=1972s">32:52 AI 代码留下多少</a><span class="bad">（链接未验证）</span> · <a href="https://youtu.be/5AC_gIAjrtg?t=2452s">40:52 巫师塔</a><span class="bad">（链接未验证）</span> · <a href="https://youtu.be/5AC_gIAjrtg?t=2977s">49:37 一晚花掉几千美元</a><span class="bad">（链接未验证）</span></p>
 <div class="block"><span class="tag">事实</span><p>Latent Space 主播 swyx 对谈 Atlassian CEO Mike Cannon-Brookes。被问为什么不信「暗工厂」（人走灯灭、机器自己造软件），他把人和 agent 的协作分成四种：配对、委派（派 agent 替你开会）、一问一答的协作、人设定循环后自主跑的 agent，并主张把它做进 Jira、Confluence、Loom 等人本来就在用的界面。他认为演进阶梯是提示词→agent→重复运行的框架（harness）→上下文→循环→工厂，最好的「巫师」要把技巧从塔里拿出来教给别人；「不是每个改动都要人审」但他反对「没有改动需要审」，哪些该审、哪些不用（80/20 还是 20/80）现在还不知道。他举内部 Story Factory 把 Loom 桌面应用的代码转成可编程设计资产、自动生成 4K 演示视频；也说 Atlassian 的 Teamwork Graph 做了八年，把工作项、文档、代码、PR、部署等链接建成强类型图谱，超过 2,500 亿个对象和连接，公司自测同样任务可省 20%–30%、部分场景超过 40% 的 token。节目引用 Atlassian 旗下 DX 的 AI SDLC Index（500 多家组织、超过 34 万名工程师）：同一张表里 AI 写出的代码占比从 4 月 49% 升到 10 月 69.7%（企业自报），存活在提交里的比例从 79.9% 降到 68.2%；每单位产出的 AI 花费从 4 月 8.85 美元到 9 月 39.98 美元、10 月回落到 29.11 美元（488 家公司；产出按合并 PR 加权，总花费为下限）。</p></div>
@@ -245,7 +279,7 @@
 <!-- section:friday -->
 <section id="friday" class="item">
 <h2>周五精读｜2026 年 12 月 25 日原刊</h2>
-<h3>【本周精读】agent 写了几乎全部代码，但「做什么」还是人说了算</h3>
+<h3 id="f1">【本周精读】agent 写了几乎全部代码，但「做什么」还是人说了算</h3>
 <p><a href="https://www.anthropic.com/research/ai-changing-ai-research">《How AI is changing AI research》</a>｜Anthropic 官方研究博客，Jun Shern Chan、Francesco Mosconi 等主持，2026 年 12 月 21 日发布。⚠️ 第一方数据、公司自报，没有外部审计；OpenAI 近期发布了类似口径的内部报告，两份可互为参照。</p>
 <p><strong>一、核心论点｜AI 接管了「怎么干」，还没接管「干什么」。</strong> Anthropic 首次把自己研发流程被 AI 改造的程度量化公开：到 11 月底，约一半研发工作流到了「人定方向、agent 干到完、人验收放行」这一档，合并进主代码库的改动几乎全部由 agent 写出；但「接下来做什么」只有 14% 交给 AI，没有任何一条工作流做到全程无人。自动化严格从目标清晰的工作开始，人正在把时间挪向两处：目标模糊的判断，和安全。</p>
 <p><strong>二、证据强度｜产出翻倍是硬数据，自动化比例当量级看。</strong> 先把故事线摆正：Anthropic 每周随机抽约 200 名员工的工作记录，聚成 5,597 条工作流，按 Epoch AI 的六级量表（AL0 无人参与，到 AL5 全程无人）逐条评级，再用代码库日志、训练运行记录交叉验证。带分母的关键几组：</p>
