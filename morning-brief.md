@@ -1,6 +1,6 @@
 # 晨间简报（每日更新）
 
-更新：2026-12-27 · 每日内参 6 条（12 月 27 日）· YouTube 策展 3 期（12 月 26 日）· 周五精读 1 篇（12 月 25 日）· as_of 08:44（北京时间）
+更新：2026-12-27 · 每日内参 6 条（12 月 27 日）· YouTube 策展 3 期（12 月 27 日）· 周五精读 1 篇（12 月 25 日）· as_of 21:39（北京时间）
 
 ## 给 AI 的指令（把本页链接发给 AI，或直接说「开始」）
 
@@ -121,51 +121,61 @@
 <!-- /section:news -->
 
 <!-- section:youtube -->
-## YouTube 策展｜2026 年 12 月 26 日原刊
+## YouTube 策展｜2026 年 12 月 27 日原刊
 
-本期由课代表补出。正文依据三期节目 YouTube 字幕全文撰写；回查时间戳取自三期节目官方章节，逐个核对。
+本期由课代表补出（agy 调用失败，据已核对的官方逐字稿手写）。正文依据两份 TED 官方逐字稿和一份 Latent Space 节目官方转写全文撰写；前两期回查时间戳直达 TED 官方页面，第三期按节目官方章节定位，逐个核对；YouTube 链接未验证。
 
-### 7｜硅谷101 重磅复盘：DeepSeek 到底创新了什么，哪些是误读？
+### 7｜Ray Dalio：怎么让最好的想法赢——不靠老板拍板，也不靠一人一票？
 
-**方向 · 经典沉淀 · 算力资本开支与模型架构　日期 · 2025 年 2 月 · 硅谷101【101 Explain】**
+**方向 · 经典沉淀 · 组织决策与想法择优　日期 · 2017 年 9 月（4 月录制）· TED · Ray Dalio（桥水基金创始人）**
 
-**来源**　[YouTube 原片](https://www.youtube.com/watch?v=b_OpjUz7zN8)（链接未验证） · 本期内参依据节目 YouTube 字幕全文撰写（已通读核对）
+**来源**　[YouTube 原片](https://www.youtube.com/watch?v=HXbsVbFAczg)（链接未验证） · [TED 官方英文逐字稿](https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win/transcript?language=en)（已通读核对）
 
-**事实**　节目要回答的问题：2025 年 1 月那场 DeepSeek 冲击里，哪些是真创新，哪些是误读。时间线：2024 年 12 月底，量化基金幻方旗下的 DeepSeek 发布 6700 亿参数的 V3；2025 年 1 月 20 日开源推理模型 R1-Zero 和 R1，以低得多的成本做到不输 OpenAI o1 太多的推理性能。1 月底达沃斯论坛上，微软 CEO 纳德拉和 Scale AI 创始人 Alexandr Wang 公开点名 DeepSeek 表现最出色，1 月 27 日英伟达单日跌 17%、市值蒸发 5600 亿美元，创当时美股上市公司单日损失纪录。硅谷101 春节组了 5 人研究小分队，采访数十位从业者和投资人，把技术、资本、市场三条线复盘了一遍。
+**事实**　演讲要回答的问题：一家公司怎样做决定，才能让最好的想法胜出。Ray Dalio 是对冲基金桥水（Bridgewater）的创始人。开场他说，激进透明（radical transparency，把真实想法摆到台面上）和算法化决策正在到来。他先讲自己：12 岁用当球童赚的钱买股票，买的第一只 Northeast Airlines 翻了三倍，纯属运气；后来才明白，做投资和创业都要「反共识且正确」——共识已经反映在价格里。真正的转折是 1982 年：他算出美国银行借给发展中国家的钱远超这些国家能还的数额，断定会有大萧条以来最大的债务危机。那年 8 月墨西哥果然违约，债务危机来了；但他同时押注美国经济和股市会跟着崩，结果经济和股市反而上涨，他几乎赔光、遣散员工，向父亲借 4000 美元付家用。他把这次失败当成一生最大的教训：从「我是对的」改成问「我怎么知道我是对的」。
 
-**事实**　技术上的真创新有两项（V2 时代已引入，V3 放大）。一是 MoE（混合专家）：把大模型拆成一群「专才子网络」，路由器按输入把任务派给最擅长的几个专家——节目打的比方是餐厅里一群顶级厨师各专一道菜、聪明服务员按点单分派；DeepSeek 的关键改进在负载均衡，以前专家忙闲不均，分散到不同节点部署时问题更明显。二是 MLA（多头潜在注意力）：注意力机制要给上下文的每个位置存一份键值缓存（KV cache），是推理显存的大头；MLA 把它压缩成低维潜在表示，缓存变小、推理变快。两个「省」叠加，DeepSeek 自报 V3 训练只用 278.8 万个 H800 GPU 小时，按 2 美元/小时的租赁价折算约 557.6 万美元。争议逐个核：是否「蒸馏/套壳」OpenAI、成本为何这么低、安全漏洞与法律风险；对行业的影响判断：OpenAI 开启新融资、面临被迫降价，Meta 进入 war room，英伟达溢价受冲击但 CUDA 生态壁垒不被击垮（业界没有动力大规模更换算力范式），「AI 届拼多多」式价格战开打、利好应用层。
+**事实**　后来他给桥水定的原则：既不要独裁（我说了算），也不要民主（每人意见等价），要「想法择优机制」（idea meritocracy）——让最好的想法赢。前提是两条：激进真实（说真话）和激进透明（所有人都能看到一切）。他们录下几乎所有对话、向全公司公开；例子是一封群发全公司的邮件：员工 Jim Haskel 给 Dalio 当天开会打 D-，说他根本没准备好、不可能乱成那样。Dalio 说这很好——他需要这种反馈，不让员工说真话关系就不一样，不公开就没有想法择优。做法上，他把自己犯过的错写成一条条「原则」，再嵌进算法，让电脑和他并行做决定、事后对比：电脑更快、能处理更多信息、更少情绪化，大幅改进了决策。现场演示的工具叫 Dot Collector（点收集器）：开会时每个人可以就别人的「思考」按几十个属性打 1 到 10 分，比如开放与武断的平衡；24 岁刚毕业的研究员 Jen 给 CEO 打了 3 分。当大家从「输入自己的意见」切到「俯瞰整块屏幕」，看到自己的意见只是众多之一，就会问「我怎么知道我是对的」，争论从争对错变成找客观标准。最关键的机制是「可信度」（believability）：按每个人过去的判断记录给意见加权——他举了一个投票例子，多数人一个方向，按可信度加权后结论完全相反。
 
-**观点 / 未核实**　557.6 万美元是自报 GPU 小时数按租赁价折算的口径，不含数据、人力和前期实验，媒体常把它引用成「训练总成本」，需按口径理解；蒸馏争议在节目制作时没有定论；字幕为自动/人工字幕转写，个别术语或有个别出入。
+**观点 / 未核实**　这是 Dalio 对自己公司做法的自述：桥水「过去 26 年有 23 年赚钱」「为客户赚的钱超过任何对冲基金」是他的口径，演讲没有给第三方数据；「多数人约 18 个月后会喜欢这种透明环境」「25%–30% 的人不适合」是桥水内部的经验值，不是独立研究；Dot Collector 的权重和算法细节没有公开，外部无法复核；他还澄清「激进透明」不是所有事都说（不必告诉别人他秃顶或孩子丑），只说重要的事。
 
-**为什么值得关注**　**DeepSeek 的超额收益来自「把缓存的每一个字节都当成本来管」——这和嵌入式软件里省每一字节内存是同一种工程观。** 理解 MLA 压 KV cache，就能理解为什么同类任务能跑出更低的延迟和账单；MoE 的负载均衡，对做多智能体、多服务部署的人是同一个问题：专家（或服务）忙闲不均时，瓶颈不在算力总量而在分派。回查：[02:55 MoE与MLA技术解析](https://youtu.be/b_OpjUz7zN8?t=175s) · [14:48 争议1：是否蒸馏](https://youtu.be/b_OpjUz7zN8?t=888s) · [20:08 争议2：为何成本低](https://youtu.be/b_OpjUz7zN8?t=1208s) · [42:09 是否绕过了CUDA](https://youtu.be/b_OpjUz7zN8?t=2529s) · [50:29 英伟达的溢价与壁垒](https://youtu.be/b_OpjUz7zN8?t=3029s) · [1:04:41 梁文锋与幻方成长史](https://youtu.be/b_OpjUz7zN8?t=3881s)（YouTube 链接未验证）
+**为什么值得关注**　**让最好的想法赢，靠的不是「谁官大」，也不是「一人一票」，而是两件事：让每个人的真实判断和依据都可见，再按「谁过去在类似问题上判断更准」给意见加权。** 这正是多 agent 协作里最没被回答的问题：多个 agent 各写一版、再由评委选最好（Karpathy 的 LLM Council 就是让各家模型独立作答、互相评审、再由主席汇总），和 Dot Collector 是一个思路的两种实现——但「评委怎么定、谁的票更重、谁有最终否决权」这一层，目前基本还是缺的。能直接借的三个动作：评审会上先要「依据」再要「结论」；按「这个人过去判断的命中率」给意见加权，而不是按职级；把重复犯的错沉淀成能写进流程或脚本的「原则」。边界也要记住：18 个月和 25%–30% 是桥水自己的经验，照搬「透明」之前先分清哪些事该透明。
 
-### 8｜清华刘嘉：背知识的教育已经没用了，人该学什么？
+**回查**　[00:00 开场：透明与算法化决策正在到来](https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win?t=0) · [02:41 把错误当谜题，解开得到「原则」](https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win?t=161) · [03:57 1982 年：判断对了一半，却几乎赔光](https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win?t=237) · [06:16 从「我是对的」到「我怎么知道我是对的」](https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win?t=376) · [06:39 想法择优：不是独裁，也不是民主](https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win?t=399) · [07:30 员工给 CEO 打 D- 的邮件](https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win?t=450) · [08:47 Dot Collector：开会时给别人的思考打分](https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win?t=527) · [11:53 按「可信度」给意见加权](https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win?t=713) · [13:15 集体决策是秘密武器](https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win?t=795) · [14:21 约 18 个月，25%–30% 的人不适合](https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win?t=861) · [15:46 想象一个想法择优的算法](https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win?t=946)
 
-**方向 · 经典沉淀 · 脑科学视角的智能与重新学习　日期 · 2026 年 3 月 · 课代表立正**
+### 8｜Craig Costello：量子计算机真要来了，今天的加密为什么可能已经来不及？
 
-**来源**　[YouTube 原片](https://www.youtube.com/watch?v=-Et3GJRSI_0)（链接未验证） · 本期内参依据节目 YouTube 字幕全文撰写（已通读核对）
+**方向 · 经典沉淀 · 密码学、量子计算与后量子迁移　日期 · 2019 年 11 月（5 月录制）· TED · Craig Costello（微软研究院密码学与安全组高级研究员）**
 
-**事实**　整期的主问题：从脑科学看，AI 到底是什么、人该学什么。刘嘉（清华大学教授、脑科学家，北大/MIT 之间往返二十多年）先把 Hinton 的坚持讲成一个底层信仰：人之所以有智能，是因为大脑里「神经元相互连接」这种架构；把架构搬给机器，智能就会自己涌现——所以智能最核心的两点是学习能力（可以无限获取新知识）和涌现能力（没有天花板，而人有天花板）。他给「学会」下的定义是归纳、演绎与创造：从例子中提规律，用规律推没见过的情形，创造是两者的重组。顺着框架他做了一批判断：会走路的人形机器人表演「本质上是欺骗老百姓」——没有「感知世界、再按所见改变世界」的闭环，和流水线机械臂是一回事；「很多人觉得能用 AI 就叫 AI 原生，那是瞎扯」——AI 原生是思维范式的根本改变；AI 没有死亡意识，也就没有「我为什么活着」的压迫，意义感与自主进化是 AI 的真难题。
+**来源**　[YouTube 原片](https://www.youtube.com/watch?v=I3BJVaioX_k)（链接未验证） · [TED 官方英文逐字稿](https://www.ted.com/talks/craig_costello_in_the_war_for_information_will_quantum_computers_defeat_cryptographers/transcript?language=en)（已通读核对）
 
-**事实**　后半落到教育。他说现在国内外教育基本是「基于记忆的教育」——背古诗、记细节、考知识点，而所有知识在大模型里唾手可得，记忆知识的教育已经彻底没有价值；要回归教育的本质：教育一个人如何成为他自己——什么是我的兴趣、我的目标。理由是一个新现实：「任何人都可以是一人公司：一个人加上一万张显卡，将来可能两张显卡就够」，不再依赖名校背景和资源；孩子一旦有了兴趣，天下谁都拦不住。他自己的做法与此一致：辞掉全部行政职务、全力思考「怎么和 AI 对话、和 AI 共生」，理由是不想错过这个时代。
+**事实**　演讲要回答的问题：为什么这一场「制码者 vs 破译者」的战争，密码学家可能守不住，以及在量子计算机到来前怎么换锁。开头是几百年猫鼠游戏：16 世纪苏格兰玛丽女王的密信被伊丽莎白的人破译，因此被砍头；二战纳粹的 Enigma 被图灵造的机器破掉。直到 1970 年代出现「公钥密码学」（public-key cryptography）：通信双方不必事先交换密钥，就能和世界上任何人安全通信——今天每部手机、每台电脑的加密都靠它。它的地基是「难算的数学题」：两个数相乘很容易，反过来「哪两个数相乘得这个数」（整数分解）很难。他现场出题：哪两个两位数相乘得 851？答案是 23×37；数字再大一点，全球最快的超算算到宇宙寿命结束也算不出来。
 
-**观点 / 未核实**　「一人公司加一万张显卡」是讲者的比喻判断，不是测算；对人形机器人表演的批评针对表演型展示，不等于对具身智能的整体否定；「学会=归纳、演绎与创造」是讲者的框架，不是学界统一定义。
+**事实**　转折来自量子力学：微观粒子可以同时朝两个方向自旋、同时在两个地方；各国因此在竞赛造量子计算机。量子计算机的基本单位叫量子比特（qubit）：普通比特只能是 0 或 1，qubit 可以同时是 0 和 1 的某种组合（叠加态）；1 个 qubit 同时处理 2 种组合，2 个 4 种，3 个 8 种——每加 1 个，同时处理的组合翻倍。普通电脑只能把密钥的所有可能逐个试过去，量子计算机却能一次从指数级多的组合里提取信息，几步就刷掉错误组合、锁定正确密钥。所以它「会把现在保护所有人的加密轻易破掉」：像长矛对纸做的盾，拿到量子计算机的人就拿到数字世界的万能钥匙。为什么「还没造出来也可能来不及」：量子计算机已在各国实验室，规模还小；有人说 10 年后、有人说 30 年后。但第一，标准化、部署、推广一套新加密要很多年；第二，更麻烦的是「现在存、以后解」——政府和情报机构可能已经把今天截获的加密数据存下来，等量子计算机造好再回头解密；政府、金融、军事里有些数据要保密 25 年，如果量子计算机 10 年后出现，这些人已经晚了 15 年。
 
-**为什么值得关注**　**「记忆知识」的教育和考核正在失效，留下的是归纳、推演，和「我是谁、我要什么」。** 这条与此前解读过的 Miles Cranmer《How to Avoid AI Brain Rot》是同一条线的两份独立证据：把记忆外包给模型没问题，把归纳和推演也一起外包掉才是脑腐。落在两处都适用：家里孩子的教育选择，把「考上名校再谈目标」换成尽早找到兴趣；团队新人的验收标准，考「会不会挑该测什么」，不考「背没背过规程」。回查：[14:00 Hinton为什么坚持神经网络](https://youtu.be/-Et3GJRSI_0?t=840s) · [16:31 学会=归纳、演绎与创造](https://youtu.be/-Et3GJRSI_0?t=991s) · [25:31 智能如何涌现](https://youtu.be/-Et3GJRSI_0?t=1531s) · [56:30 具身智能为什么难](https://youtu.be/-Et3GJRSI_0?t=3390s) · [1:35:31 AI时代孩子怎么学](https://youtu.be/-Et3GJRSI_0?t=5731s)（YouTube 链接未验证）
+**事实**　出路是找新的「难数学题」：比大数分解更难、连量子计算机也算不动。他说密码学家近年把数学翻了个遍，线索在高维几何问题——这些问题的定义在 500 维以上（不是高中的二维三维几何），他们相信量子计算机也够不着。收尾：不论技术走到哪，秘密是人性的一部分，值得保护。
 
-### 9｜硅谷101 E265：Skydive 和 Astra 6.3 这一周——AI 十倍速，人还在线性爬坡
+**观点 / 未核实**　这是 2019 年的演讲：它指向的「高维几何难题」方向，后来落成 2024 年美国 NIST 发布的首批后量子密码标准（ML-KEM、ML-DSA 等，基于格等数学问题）——这是演讲之后的事，演讲没有覆盖；「10 年或 30 年」是当年转述的估计，不是确定时间表；「500 维几何」是演讲者的通俗说法，不是完整技术定义。
 
-**方向 · 深度前沿 · Computer Use 与通用模型的边界　日期 · 2026 年 12 月 21 日（12-17 录制） · 硅谷101**
+**为什么值得关注**　**「先存下来、以后再解」决定了迁移的截止日期不在量子计算机造好那天，而在「数据要保密多少年」减「换锁要多少年」的减法里。** 这正是 12 月 23 日聊过的 PQC（后量子密码）：要换的不是某一个算法，而是整套加密、签名和证书的迁移计划，而且必须提前很多年动手——演讲里的算法是 25 年保密期减 10 年等待，已经晚了 15 年。看任何一份「后量子迁移」计划，先问两个数：这些数据要保密到哪一年、从标准到全量部署要多少年，再看时间够不够。对车企和嵌入式尤其要留意车端、OTA、产线和供应链里用了十几年的密钥、证书与签名——它们的生命周期比很多系统都长。
 
-**来源**　[YouTube 原片](https://www.youtube.com/watch?v=mh9vt-T2h9I)（链接未验证） · 本期内参依据节目 YouTube 字幕全文撰写（已通读核对）
+**回查**　[00:00 制码者与破译者的战争](https://www.ted.com/talks/craig_costello_in_the_war_for_information_will_quantum_computers_defeat_cryptographers?t=0) · [02:19 公钥密码学：不用事先交换密钥](https://www.ted.com/talks/craig_costello_in_the_war_for_information_will_quantum_computers_defeat_cryptographers?t=139) · [03:33 851 的分解题](https://www.ted.com/talks/craig_costello_in_the_war_for_information_will_quantum_computers_defeat_cryptographers?t=213) · [04:01 整数分解：今天加密的地基](https://www.ted.com/talks/craig_costello_in_the_war_for_information_will_quantum_computers_defeat_cryptographers?t=241) · [06:03 各国在竞赛造量子计算机](https://www.ted.com/talks/craig_costello_in_the_war_for_information_will_quantum_computers_defeat_cryptographers?t=363) · [08:01 长矛对纸做的盾](https://www.ted.com/talks/craig_costello_in_the_war_for_information_will_quantum_computers_defeat_cryptographers?t=481) · [09:42 qubit 与叠加态](https://www.ted.com/talks/craig_costello_in_the_war_for_information_will_quantum_computers_defeat_cryptographers?t=582) · [10:21 每加一个 qubit，组合翻倍](https://www.ted.com/talks/craig_costello_in_the_war_for_information_will_quantum_computers_defeat_cryptographers?t=621) · [11:18 量子计算机怎样刷掉错误组合](https://www.ted.com/talks/craig_costello_in_the_war_for_information_will_quantum_computers_defeat_cryptographers?t=678) · [13:09 有人说 10 年，有人说 30 年](https://www.ted.com/talks/craig_costello_in_the_war_for_information_will_quantum_computers_defeat_cryptographers?t=789) · [13:35 现在存、以后解](https://www.ted.com/talks/craig_costello_in_the_war_for_information_will_quantum_computers_defeat_cryptographers?t=815) · [14:17 要保密 25 年的数据已经晚了 15 年](https://www.ted.com/talks/craig_costello_in_the_war_for_information_will_quantum_computers_defeat_cryptographers?t=857) · [15:07 500 维的几何难题](https://www.ted.com/talks/craig_costello_in_the_war_for_information_will_quantum_computers_defeat_cryptographers?t=907)
 
-**事实**　整期从投资人 Elad Gil 的长文《2027：AI 十倍加速》讲起：AI 能力在指数增长，人的理解和部署是线性的，于是出现两道鸿沟——认知差和部署差；世界分三拨人：99% 活在一两年前，1% 活在当下，前沿实验室里的百万分之一已经住进未来。本周两个案例是鸿沟的实证。Skydive：OpenAI 12 月 14 日发布的替你操作电脑的 Agent——看着屏幕、听语音、替你点按，底层用中档模型 GPT-6.1 Terra，响应比上一代 Computer Use 快 17 到 26 倍；嘉宾黄东旭（PingCAP 联创/CTO、Llama Ventures 合伙人）实测「打开浏览器、搜关键字、点开第一集、挂英文字幕」，话音未落已经做完，「言出法随」；代价是让渡本地权限与隐私。GPT-6.3 Astra：数日前发布，《黑神话：悟空》制作人冯骥用「惨绝人寰」形容实测——碎纸机碎掉的纸拼回原样、看笔杆晃动猜字，演示几乎每条都在展示算力的暴力美学。
+### 9｜Grok Bot 1.0 团队：一个月合并 1.1 万个 PR，里面有多少是新功能？
 
-**事实**　嘉宾的判断框架值得整段记。黄东旭：把机器人和 Agent 全扒掉，模型本质就三样——算力、算法、数据；算法的 recipe 已经明确（大 Transformer + 后训练强化学习），唯一变数是数据；当年具身公司赌「用视频和物理世界数据走另一条训练路线」，今天通用模型正在吃掉垂直大脑——「我们不需要世界模型，也不需要机器人大脑，只需要一个足够快的 Transformer」；但他同时承认差距：具身基准里 72 个接触类任务正确率还是 0%，方向对了、落地很远。给使用者的分工标准很具体：任务依赖行业最佳实践软件（P 图用 Photoshop、剪音频用 Audition）就交给 Computer Use，别重新发明轮子；验证成本低的任务（数学证明可以跑 Lean——形式化验证工具，对错由机器判定）交给编程智能体长跑。投资侧的转向：后训练权重上升，评估具身公司看「部署闭环」，海量第一视角数据不如高质量边缘案例。收尾推演：AI 生成的代码看不懂怎么办——可能催生「vibe coding 保险」：保险公司扫一遍代码库、按出问题的概率定价，就像不懂发动机的人也敢坐飞机。
+**方向 · 深度前沿 · 多 Agent 协作、技能评测与工程组织　日期 · 2026 年 12 月（12-03 发布）· Latent Space（AI Engineer CODE 现场录制）· Lauren Tan、Matt Palmer（SpaceXSI，原 Cursor 团队）**
 
-**观点 / 未核实**　17-26 倍是 OpenAI 口径经节目转述；Astra 发布日期节目字幕一处作「2 月 11 日」，按上下文（三天后为 12 月 14 日）应为 12 月 11 日之误，本条按后者写；黄东旭的基金投资具身赛道，其「通用吃掉垂直」的判断与自身立场相关，应带着听；冯骥的评价是其个人微博言论。
+**来源**　[YouTube 原片](https://www.youtube.com/watch?v=wyM8cSv85hk)（链接未验证） · [节目页](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/) · [官方转写（VTT，时间戳据此核对）](https://rss.beehiiv.com/podcasts/transcriptions/01a23f49-35b8-7e4b-966e-e7154afe9eb1.vtt)（已通读核对）
 
-**为什么值得关注**　**「验证成本」正在成为任务分派的第一变量：机器能判对错的给 agent 长跑，依赖行业最佳实践的给 Computer Use，两者都不行的才留给人。** 这与每天调度 agent 干活的方式直接同频，也可以直接搬进测试分工：一条用例能不能自动判 pass，决定它进自动化回归还是人工评审——判定成本低的环节先吃 AI 红利。另一句值得带走：面对认知差与部署差的鸿沟，组织能做的是把「部署」做成流程和验收，而不是等个人自觉跟进。回查：[1:40 震惊瘫坐：17-26倍](https://youtu.be/mh9vt-T2h9I?t=100s) · [8:49 架构拆解：中等模型与全双工流式推理](https://youtu.be/mh9vt-T2h9I?t=529s) · [23:02 Computer Use还是Coding](https://youtu.be/mh9vt-T2h9I?t=1382s) · [52:33 语言模型吃掉一切](https://youtu.be/mh9vt-T2h9I?t=3153s) · [1:04:29 AI验证难题催生保险](https://youtu.be/mh9vt-T2h9I?t=3869s)（YouTube 链接未验证）
+**事实**　整期的主问题：当「个人助手」变成一个有自己电脑、能进 Slack、能开会、能主动干活的「同事」时，它和之前的 agent 差在哪、重度用户怎么用、团队内部怎么争论和决定。背景（主播开场）：Cursor 今年从 IDE 转向云端 agent，8 月完成被 SpaceX 收购（主播口径：600 亿美元），团队现名 SpaceXSI，同月上线 Grok Bot；9 月宣布 40 万周活用户、10 月 80 万付费周活用户；Grok Bot 1.0 在 AI Engineer CODE 大会现场发布，打包了多人（multiplayer）队友、主动（proactive）队友、更多电脑操作和更多连接。两位嘉宾：Lauren Tan（Grok Bot 团队；她公开分享的技能包 PStack 和演讲在 AI Engineer 圈很有名）与 Matt Palmer（负责 Grok Bot 的更新日志视频，之前在 Replit 做开发者关系）。他们把用法分成几级：第 1 级，把 Gmail、Slack、Notion、X 等连上再提问——Matt 的例子是找去年买的 Nike 鞋型号，Gmail 搜不到，bot 找到了；第 2 级，回看自己每天干的活，问「如果我要雇个人来做，能不能雇个 bot 来做」——Lauren 的做法是把知识库连进去，入职时不用再给经理发 Slack 问问题；第 3 级，一群 bot 接力——一个 bot 在 X 上找用户反馈，交给另一个 bot 去启动云端编码 agent；第 4 级是「工厂」（她不太喜欢这个词）：让 agent 从想法一路做到写码、部署、监控、修 bug，而 bot 更像一个同事——你给它发消息、打电话，它记得你的事。
+
+**事实**　最有信息量的是「1.1 万个 PR」：Lauren 说团队上个月合并了约 1.1 万个 PR（拉取请求，一次代码合入），但「这不等于 1.1 万个新功能」——不到 20% 的 PR 是新功能，其余是修 bug、打磨、可靠性和性能；团队一直在下架功能，只保留通过内部试用（dogfooding）的东西：新功能藏在功能开关（feature flag）后面，先让同事用，内部没人用就不发布。技能（skill，给 agent 的说明书，一个 Markdown 文件）这块：Lauren 最喜欢的技能之一是「用你自己的话说一遍」（In Your Own Words）——让 agent 把你说的话用它的语言复述回来，因为模型现在默认就能写出好代码，瓶颈变成了「意图」：它到底有没有听懂、是不是在造对的东西？她的技能包有一套评测法：按评分表让模型当评委打分，再交叉用一个不同模型家族的评委，因为模型会偏袒自家模型的回答。她还提醒技能有实际上限（约 100 个）：每个技能的名字和描述都会注入上下文，太多会互相稀释、被随机截断；她的技能包用「disable model invocation」字段把技能改成「点名才生效」，避免上下文污染，正文也尽量短。Matt 说技能就是「保存下来的提示词」，每一代模型变强就要删一批；Lauren 预计 PStack 一两年后可能就不存在了——系统提示词和技能都是「模型还不会时的补丁」。harness（模型外面那层框架）也还在托着模型，半年到一年会缩；模型目前不理解「身份」和社交线索（多人聊天里谁在说话、谁的意见该更重），得靠 harness 补。两个 bot 协作的现场说法：Lauren 有 10 到 15 个 bot 互相说话、协调；她让一个 bot 去和同事 Ian 的 bot 聊清楚事情、带一个 PR 回来——「还行，但可以更好」。每个 bot 有自己的电脑（虚拟机、终端、浏览器，能装 Linux 软件），Cursor 的插件也是 Grok Bot 的插件，所以它更像一个「有自己的东西的同事」。开会时 bot 可以在聊天里被 @ 去查资料（像播客里的「Jamie，把那个调出来」）。
+
+**事实**　产品争论怎么收场：团队为「做专门界面还是更 agentic」长期有分歧，最后靠功能开关、内部试用和「内部产品市场匹配」决定去留；开发自下而上，谁说的事实对大家就听谁的。收尾两个自省：Lauren 年初精疲力尽、现在重新充电，觉得有责任带大家一起走、别被 AI 吓到；Matt 说「我们是个炒作机器」，要警惕「生产力剧场」——花了一千亿 token，这周交付了什么？「我搭了个工厂，但工厂什么都不生产。」两人也说到：学编程、学领域词汇（比如做动画要懂「缓动曲线」）仍然有用，学词汇的过程就是和 agent 沟通本身；如果 token 换来的是学到东西、改变行为，就不算浪费。反馈路径：你可以让自己的 bot 给团队发反馈，它会进他们的 Slack 频道，再由他们的一些 bot 捡起来处理。
+
+**观点 / 未核实**　用户数（40 万周活、80 万付费周活）、收购价（600 亿美元、8 月交割）是主播开场引用的公司口径；「约 1.1 万个 PR、不到两成是新功能」是 Lauren 的演讲口径和估计（节目页写作「10 月约 1.1 万个 PR、不到五分之一是新功能」），没有第三方审计；「约 100 个技能上限」「PStack 一两年后消失」是她的经验与预测；SkillOpt 是微软研究院的研究，节目里只提了一句；转写为官方音频自动转写，专有名词有出入（例如把 Grok Bot 写成 GroqBot）。
+
+**为什么值得关注**　**模型默认能写出好代码之后，瓶颈从「会不会写」变成了「听没听懂」和「谁来验收」——两招可以直接搬：开工前先让它把你的话用自己的话复述一遍；给技能做评测时用盲评，并换一个模型家族的评委。** 这和他这周问的多 agent 协作接得很紧：他们做到 10 到 15 个 bot 互相协作，卡住的恰恰是「身份」和「谁的意见更重」——正好接上 Dalio 那期的「可信度加权」：多 agent 不是拉个群就行，谁有资格拍板、按什么加权才是真问题。另一条是「1.1 万个 PR、不到两成是新功能、还在不停下架」：看 AI 编程的产出别数 PR，要问留下来的是什么、下架了多少。
+
+**回查**　[YouTube 原片](https://www.youtube.com/watch?v=wyM8cSv85hk)（链接未验证） · [节目页（含官方章节）](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/) · [00:00 开场：11,000 个 PR 不等于 11,000 个新功能](https://youtu.be/wyM8cSv85hk?t=0s) · [01:08 40 万周活、80 万付费周活](https://youtu.be/wyM8cSv85hk?t=68s) · [06:24 使用阶梯：先连上所有东西](https://youtu.be/wyM8cSv85hk?t=384s) · [09:38 第 2 级：如果把这份活雇人做，能不能雇个 bot](https://youtu.be/wyM8cSv85hk?t=578s) · [10:30 第 3–4 级：一群 bot 与「工厂」](https://youtu.be/wyM8cSv85hk?t=630s) · [13:57 bot 替你开会](https://youtu.be/wyM8cSv85hk?t=837s) · [15:30 1.1 万个 PR，不到两成是新功能](https://youtu.be/wyM8cSv85hk?t=930s) · [17:24 「用你自己的话说一遍」：瓶颈是意图](https://youtu.be/wyM8cSv85hk?t=1044s) · [22:52 技能约 100 个是上限](https://youtu.be/wyM8cSv85hk?t=1372s) · [26:56 盲评与换一个模型家族当评委](https://youtu.be/wyM8cSv85hk?t=1616s) · [31:44 harness 还在托着模型](https://youtu.be/wyM8cSv85hk?t=1904s) · [34:26 两个 bot 和一个 PR](https://youtu.be/wyM8cSv85hk?t=2066s) · [44:02 每个 bot 有自己的电脑](https://youtu.be/wyM8cSv85hk?t=2641s) · [49:04 功能藏在开关后，内部没人用就不发布](https://youtu.be/wyM8cSv85hk?t=2944s) · [55:55 「生产力剧场」：搭了工厂却什么都不生产](https://youtu.be/wyM8cSv85hk?t=3355s) · [1:01:20 让 bot 把反馈发进他们的 Slack](https://youtu.be/wyM8cSv85hk?t=3680s)（YouTube 链接未验证）
 <!-- /section:youtube -->
 
 <!-- section:friday -->
